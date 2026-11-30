@@ -16,36 +16,37 @@ checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECA
 
 ## In plain words
 
-Number theorists study **L-functions**: functions built from whole numbers. The places where such a function equals
-zero, its **zeros**, are where the famous questions live. One of the most studied L-functions belongs to the
-**elliptic curve** y² + y = x³ − x² − 10x − 20, the curve 11a1, of the smallest possible "conductor" (11); its two
-isogenous companions share this L-function.
+**The big question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous
+questions are about their **zeros**. Each L-function has a **heat dial** t: turning it up smooths the function and herds
+its zeros onto one line. The smallest setting that gets every zero onto the line is the **de Bruijn-Newman constant** Λ.
+How small is it for the **elliptic curve** called 11a1?
 
-Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line.
-The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is
-known that Λ ≥ 0 (Dobner 2020), and classical theory gives Λ ≤ 1/2 for free. As far as our dated search found
-(below), numbers below 1/2 were known only for "degree 1" L-functions (the Riemann zeta function and, since October
-2026, real Dirichlet characters) and, in our own earlier record, for two weight-1 modular forms.
+**The picture.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the
+stragglers can take: if the farthest might be Δ away, all are in after a turn of Δ²/2. Starting from the far fence,
+Δ = 1, that gives 1/2, the classical bound. We don't wait out the worst case; we look. At t = 0.38 the rule says no
+zero is farther out than 0.4899, and we prove that the band between 0.374 and 0.4899 is empty. The farthest straggler
+can now be only 0.374 away, so the clock needs just 0.374²/2 more: 0.38 + 0.069938 = 0.449938. **Where the picture
+breaks.** The children are zeros in the complex plane, and the rule is a proven worst case, not the path any zero takes.
 
-**We prove Λ ≤ 0.449938 for the L-function of this curve.** As far as our dated search went, it is the first explicit
-bound below 1/2 for the L-function of any newform of weight 2 or more, and so for any elliptic curve.
+**The surprise.** The gap is stubborn. Dobner (2020) proved that Λ is never below 0, and classical theory gives 1/2 for
+free. Polymath15 (2019) built the machinery for the Riemann zeta function (Λ ≤ 0.22 there) that our method stands on.
 
-**Scale.** All numbers here use the scale of Polymath15 and Dobner, called the **z-scale** (s = (1 + iz)/2), in which
-the classical bound is 1/2. Andrade, Chang and Miller (2013) define the same constant with s = 1/2 + ix, so x = z/2 and
-every Λ in their scale is **4 times smaller**: classical 1/8, and our bound would read 0.1124845.
+**What was missing.** As far as our dated search found, nobody had proved an explicit bound below 1/2 for any elliptic
+curve: only for "degree 1" L-functions (zeta and, since October 2026, real Dirichlet characters, by Freire and
+co-authors) and, in our own earlier record, for two weight-1 modular forms.
 
-**What this is not.** The Birch and Swinnerton-Dyer conjecture and the Riemann hypothesis (in its generalised form
-for this L-function) are about the same function, but this result bears on neither: it proves neither, and assumes
-neither. The gain over 1/2 is modest, and much weaker than the degree-1 bounds.
+**Where we are.** We prove **Λ ≤ 0.449938** for this curve (0.1124845 in the 4-times-smaller scale of Andrade, Chang and
+Miller): the first explicit bound below 1/2 for any elliptic curve as far as our dated search went, which is a search
+floor, not a clearance. To check the near part of the band (out to 5000 along the line), a computer walks around its edge watching the function's
+value, which would swing once all the way round for each zero inside; it never does. Further out, a written estimate
+checked in 694 boxes to 2 trillion, then a bound, keeps zeros out. All six sealed tests held, and when shown real
+zeros on purpose the walker counted them. Limits: the gain is modest, much weaker than the degree-1 bounds; it is one
+curve; it is AI-reviewed only, not yet by a human expert; process slips are disclosed in the Scorecard, and the one in
+the near-region walk (6 walks at once) enters no certified number. It bears on neither the Birch and Swinnerton-Dyer
+conjecture nor the Riemann hypothesis.
 
-**The idea in one picture (the computer step).** Stand in a field and keep your eyes on a tree while you walk once
-around the field's fence. If the tree is inside the field, you have turned your head all the way round, once, by the
-time you are back. If it is outside, your head swings and comes back without a full turn. Counting the full turns counts
-the trees inside, without ever stepping into the field. **Where the picture breaks.** The "trees" are zeros of a
-function, the "field" is a rectangle in the complex plane (a flat map of numbers with two coordinates), and what we
-watch is the direction in which the function's computed value points. The function never blows up anywhere (it has no
-poles), so the full turns count exactly its zeros inside. Every value carries a guaranteed error bar, and each step is
-certified short enough that the value cannot swing by half a turn or more between two points, so no turn is missed.
+**Why it matters.** One look at a band shortens the wait: a finite computation closes an endless region, and the
+machinery built for zeta now reaches an elliptic curve.
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 from 0.4899 to 0.374, it reaches the line at 0.449938](figures/heat-dial-ceiling.svg)
 
@@ -128,7 +129,7 @@ flowchart LR
 
 The band 0.374 ≤ y ≤ 0.49 (y is the distance from the line) is split at x = 5000.
 
-- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The tree-and-fence picture above: walk around the rectangle
+- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The fence walk from "In plain words": walk around the rectangle
   [0, 5000] × [0.374, 0.5] and count how often the function's value turns around zero. The count is 0, so there is no
   zero inside. The walk used 50 pieces, 402 sub-segments and 73,995 evaluations in ball arithmetic (14.24 CPU-hours);
   the total turning is 1.506·10⁻⁵³ ± 6.34·10⁻⁷ radians, far from a full turn (2π). A separate checker re-derived each

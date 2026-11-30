@@ -1,0 +1,2 @@
+# Ship every file byte for byte: the pins, the manifest and the sealed hashes are taken on the exact bytes.
+* -text

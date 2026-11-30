@@ -1,0 +1,9 @@
+nbthreads=1
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+  *** lfunlambda: Warning: increasing stack size to 16000000.
+  *** _lfuninit_theta2_worker: Warning: increasing stack size to 32000000.
+4999 3.695337809573798726166194030537901933988 E-1702
+49991/10 5.797428130303695811783168555941435218445 E-1702
+24996/5 6.805815070774878379940238119426435875215 E-1702
+DONE piece 11
+exit 0

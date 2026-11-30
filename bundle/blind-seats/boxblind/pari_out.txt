@@ -1,0 +1,6 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+nbthreads = 1
+conductor 11
+compared n = 1..2000000 ; mismatches 0
+L(E,1) = 0.253841860855911
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

@@ -1,0 +1,18 @@
+== runs/f1p80_t38_10_2.json 11:45:28
+exit 0 11:45:29
+== runs/f1p80_t38_100_374.json 11:45:29
+exit 0 11:45:30
+== runs/f1p80_t42_100_374.json 11:45:30
+exit 0 11:45:31
+== runs/f1p80_t38_800_5.json 11:45:31
+exit 0 11:45:31
+== runs/f1p80_t38_3000_374.json 11:45:31
+exit 0 11:45:44
+== runs/f1p80_t38_6000_49.json 11:45:44
+exit 0 11:46:52
+== runs/f1p80_t38_9000_374.json 11:46:52
+exit 0 11:49:54
+== runs/f1p80_t38_9000_5.json 11:49:54
+exit 0 11:52:57
+BATCH_DONE
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

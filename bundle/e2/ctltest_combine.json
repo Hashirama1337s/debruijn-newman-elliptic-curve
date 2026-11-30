@@ -1,0 +1,58 @@
+{
+ "pieces": 6,
+ "points": 335,
+ "subsegments": 8,
+ "argsum_total": "2.323E-57",
+ "argrad_total": 2.0116600214531162e-16,
+ "winding_zero_certified": true,
+ "edges": {
+  "bottom": [
+   [
+    "5",
+    "50"
+   ],
+   [
+    "50",
+    "60"
+   ]
+  ],
+  "top": [
+   [
+    "5",
+    "50"
+   ],
+   [
+    "50",
+    "60"
+   ]
+  ],
+  "right": [
+   [
+    "187/500",
+    "1/2"
+   ]
+  ],
+  "left": [
+   [
+    "187/500",
+    "1/2"
+   ]
+  ]
+ },
+ "coverage": {
+  "bottom": true,
+  "top": true,
+  "right": true,
+  "left": true
+ },
+ "checks": {
+  "walks": true,
+  "chains": true,
+  "logs": true,
+  "params": true,
+  "coverage": true,
+  "winding": true
+ },
+ "fails": [],
+ "holds": true
+}

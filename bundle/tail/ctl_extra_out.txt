@@ -1,0 +1,24 @@
+E1 sigma=-0.20 n=   1  |V*-1| = 1.1044e-30  bound 1.2585e-05
+E1 sigma=-0.20 n=  10  |V*-1| = 1.9534e-24  bound 3.9796e-04
+E1 sigma=-0.20 n= 100  |V*-1| = 7.6303e-08  bound 1.2585e-02
+E1 sigma=-0.20 n= 300  |V*-1| = 1.7565e-03  bound 6.5392e-02
+E1 sigma=-0.20 n= 768  |V*-1| = 1.7753e-01  bound 2.6784e-01
+E1 sigma=+0.30 n=   1  |V*-1| = 1.1043e-30  bound 4.7991e-04
+E1 sigma=+0.30 n=  10  |V*-1| = 1.9533e-24  bound 4.7991e-03
+E1 sigma=+0.30 n= 100  |V*-1| = 7.6303e-08  bound 4.7991e-02
+E1 sigma=+0.30 n= 300  |V*-1| = 1.7565e-03  bound 1.4397e-01
+E1 sigma=+0.30 n= 768  |V*-1| = 1.7753e-01  bound 3.6857e-01
+E1 sigma=+0.60 n=   1  |V*-1| = 1.1043e-30  bound 2.1376e-03
+E1 sigma=+0.60 n=  10  |V*-1| = 1.9533e-24  bound 1.3488e-02
+E1 sigma=+0.60 n= 100  |V*-1| = 7.6303e-08  bound 8.5101e-02
+E1 sigma=+0.60 n= 300  |V*-1| = 1.7565e-03  bound 2.0494e-01
+E1 sigma=+0.60 n= 768  |V*-1| = 1.7753e-01  bound 4.3474e-01
+E1 sigma=+1.20 n=   1  |V*-1| = 1.1042e-30  bound 1.5953e-01
+E1 sigma=+1.20 n=  10  |V*-1| = 1.9533e-24  bound 2.8368e-01
+E1 sigma=+1.20 n= 100  |V*-1| = 7.6303e-08  bound 5.0447e-01
+E1 sigma=+1.20 n= 300  |V*-1| = 1.7565e-03  bound 6.6392e-01
+E1 sigma=+1.20 n= 768  |V*-1| = 1.7753e-01  bound 8.3979e-01
+E1 worst ratio = 0.6628
+E2 gint vs quad on 40 random inputs: all bounds hold: True; max relative excess 0.00e+00
+ALL PASS
+memcap: exit 0, peak 0.44 GB of 8.00 GB cap

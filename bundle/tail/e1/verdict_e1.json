@@ -1,0 +1,18 @@
+{
+ "items": {
+  "P1_sweep_2500_to_1e12_all_margins_positive": true,
+  "P2_step10": true,
+  "P3_truth": true,
+  "P4_pari_oracle": true,
+  "P6_controls": true
+ },
+ "boxes": 694,
+ "min_subbox_margin": 0.124299122,
+ "worst_box": [
+  3211.1182808876038,
+  3311.4657271653414
+ ],
+ "verdict": "HOLDS",
+ "notes": [],
+ "expected_false": []
+}

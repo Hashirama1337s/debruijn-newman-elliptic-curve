@@ -1,0 +1,16 @@
+{
+ "combiner_honest_holds": true,
+ "negtests_all_as_required": true,
+ "resume_tested": true,
+ "resume_argsum_uninterrupted": "-210.55355192061038457674605255812283830051967027593548089103",
+ "resume_argsum_resumed": "-210.55355192061038457674605255812283830051967027593548089079",
+ "instrument_sha256": {
+  "cert_combine_e2.py": "cbdb62b4f25153a347c9e218fc8bcb2214cac72d6841c82c81be3d5338c2d182",
+  "negtests_e2.py": "153dc2543b0bbd8d0372b789658536ee7269532736f7a6920160797e569892b1",
+  "make_pieces_e2.py": "d27a3edb7ef986c065ae6922294ceb8846924679932e376f9dc621f800792348",
+  "run_e2.sh": "b95a6fcca56d719cb2b084d7f34b03b930653d578105601a386025e715973ace",
+  "../cert/cert_core_ec.py": "6657436467dab218fe9464a6b198590fe47d887b6b9175aad7b458b28a6e901d",
+  "../cert/cert_wind_ec.py": "022cb66540f04da943f06c3174c9a8eead9ee5f166093c4c366768f71c518c06"
+ },
+ "all_controls_pass": true
+}

@@ -1,0 +1,3 @@
+x=9000  tail_ec (Mlow-normalised): margin -1.1740 EA 0.8899 EB 0.1607 EM 1.1235 | lead -1.174 0.890 0.161 1.123  -> AGREE
+x=12500  tail_ec (Mlow-normalised): margin -0.7443 EA 0.8025 EB 0.1343 EM 0.8075 | lead -0.744 0.802 0.134 0.807  -> AGREE
+memcap: exit 0, peak 0.44 GB of 8.00 GB cap

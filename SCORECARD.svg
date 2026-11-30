@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="244" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="244" rx="10" fill="#1c2026" stroke="#2f353d"/>
+<text x="16" y="26" font-size="16" font-weight="600" fill="#e8edf2">Scorecard: de Bruijn-Newman bound for the curve 11a</text>
+<rect x="16" y="44" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="61" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="61" font-size="13" fill="#e8edf2">E4: bar-e4-xcheck.md, verdict_e4.py, pred_high.txt  [P1 H, P2 H, P3 H, P3b H, P4 H, P4b H, P5 H</text>
+<rect x="16" y="78" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="95" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="95" font-size="13" fill="#e8edf2">E1: bar-e1-tail.md, verdict_e1.py  [P1 H, P2 H, P3 H, P4 H, P6 H]</text>
+<rect x="16" y="112" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="129" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="129" font-size="13" fill="#e8edf2">E0: bar-e0-probe.md, verdict_e0.py  [P1 H, P2 H]</text>
+<rect x="16" y="146" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="163" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="163" font-size="13" fill="#e8edf2">E5: bar-e5-boxblind.md, verdict_e5.py, compare_e5.py  [P0a H, A H, B H, C H, P4 H]</text>
+<rect x="16" y="180" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="197" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="197" font-size="13" fill="#e8edf2">E2: bar-e2-main.md, pieces_e2.txt, verdict_e2.py, cert_combine_e2.py, negtests_e2.py, make_piec</text>
+<rect x="16" y="214" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="231" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="231" font-size="13" fill="#e8edf2">E3: bar-e3-highx.md, score_e3.py, pred_e3.txt, lab_h_5000_ha  [P0 H, P1 H, P2 H, P3 H, P4 H]</text>
+</svg>

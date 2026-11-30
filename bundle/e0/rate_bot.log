@@ -1,0 +1,5 @@
+BUILD xb=5000 nodes=36865 secs=23.5
+sub-segment 1/1 done, end (5000.0, 0.374), points 202, time 247s
+DONE rate_bot argsum -89.59178467178039 +- 1.4200099116082352e-26 points 202
+memcap: exit 0, peak 0.16 GB of 2.00 GB cap
+exit 0

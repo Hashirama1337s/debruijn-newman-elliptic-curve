@@ -1,0 +1,67 @@
+SHA256 cert_core_ec.py=6657436467dab218fe9464a6b198590fe47d887b6b9175aad7b458b28a6e901d cert_wind_ec.py=022cb66540f04da943f06c3174c9a8eead9ee5f166093c4c366768f71c518c06
+BUILD xb=1050 nodes=7169 secs=5.0
+BUILD xb=1000 nodes=7169 secs=5.2
+sub-segment 1/41 done, end (1000.0, 0.5), points 177, time 46s
+sub-segment 2/41 done, end (975.0, 0.5), points 362, time 84s
+BUILD xb=950 nodes=7169 secs=4.8
+sub-segment 3/41 done, end (950.0, 0.5), points 538, time 124s
+sub-segment 4/41 done, end (925.0, 0.5), points 713, time 159s
+BUILD xb=900 nodes=7169 secs=5.2
+sub-segment 5/41 done, end (900.0, 0.5), points 889, time 201s
+sub-segment 6/41 done, end (875.0, 0.5), points 1054, time 235s
+BUILD xb=850 nodes=7169 secs=4.9
+sub-segment 7/41 done, end (850.0, 0.5), points 1226, time 275s
+sub-segment 8/41 done, end (825.0, 0.5), points 1391, time 308s
+BUILD xb=800 nodes=7169 secs=4.9
+sub-segment 9/41 done, end (800.0, 0.5), points 1550, time 346s
+sub-segment 10/41 done, end (775.0, 0.5), points 1714, time 379s
+BUILD xb=750 nodes=7169 secs=4.9
+sub-segment 11/41 done, end (750.0, 0.5), points 1865, time 414s
+sub-segment 12/41 done, end (725.0, 0.5), points 2018, time 444s
+BUILD xb=700 nodes=3585 secs=3.0
+sub-segment 13/41 done, end (700.0, 0.5), points 2174, time 475s
+sub-segment 14/41 done, end (675.0, 0.5), points 2315, time 488s
+BUILD xb=650 nodes=3329 secs=3.3
+sub-segment 15/41 done, end (650.0, 0.5), points 2463, time 506s
+sub-segment 16/41 done, end (625.0, 0.5), points 2603, time 519s
+BUILD xb=600 nodes=3329 secs=2.8
+sub-segment 17/41 done, end (600.0, 0.5), points 2739, time 535s
+sub-segment 18/41 done, end (575.0, 0.5), points 2877, time 547s
+BUILD xb=550 nodes=3329 secs=2.8
+sub-segment 19/41 done, end (550.0, 0.5), points 3006, time 562s
+sub-segment 20/41 done, end (525.0, 0.5), points 3137, time 574s
+BUILD xb=500 nodes=3329 secs=2.8
+sub-segment 21/41 done, end (500.0, 0.5), points 3267, time 588s
+sub-segment 22/41 done, end (475.0, 0.5), points 3385, time 599s
+BUILD xb=450 nodes=3329 secs=2.7
+sub-segment 23/41 done, end (450.0, 0.5), points 3511, time 613s
+sub-segment 24/41 done, end (425.0, 0.5), points 3626, time 623s
+BUILD xb=400 nodes=3073 secs=2.5
+sub-segment 25/41 done, end (400.0, 0.5), points 3740, time 636s
+sub-segment 26/41 done, end (375.0, 0.5), points 3856, time 646s
+BUILD xb=350 nodes=1537 secs=1.8
+sub-segment 27/41 done, end (350.0, 0.5), points 3964, time 657s
+sub-segment 28/41 done, end (325.0, 0.5), points 4070, time 662s
+BUILD xb=300 nodes=1537 secs=1.8
+sub-segment 29/41 done, end (300.0, 0.5), points 4177, time 668s
+sub-segment 30/41 done, end (275.0, 0.5), points 4279, time 672s
+BUILD xb=250 nodes=1409 secs=1.7
+sub-segment 31/41 done, end (250.0, 0.5), points 4381, time 678s
+sub-segment 32/41 done, end (225.0, 0.5), points 4482, time 682s
+BUILD xb=200 nodes=1409 secs=1.7
+sub-segment 33/41 done, end (200.0, 0.5), points 4583, time 688s
+sub-segment 34/41 done, end (175.0, 0.5), points 4684, time 692s
+BUILD xb=150 nodes=705 secs=1.4
+sub-segment 35/41 done, end (150.0, 0.5), points 4785, time 697s
+sub-segment 36/41 done, end (125.0, 0.5), points 4886, time 699s
+BUILD xb=100 nodes=705 secs=1.3
+sub-segment 37/41 done, end (100.0, 0.5), points 4986, time 703s
+sub-segment 38/41 done, end (75.0, 0.5), points 5079, time 704s
+BUILD xb=50 nodes=705 secs=1.3
+sub-segment 39/41 done, end (50.0, 0.5), points 5167, time 708s
+BUILD xb=25 nodes=353 secs=1.1
+sub-segment 40/41 done, end (25.0, 0.5), points 5242, time 710s
+sub-segment 41/41 done, end (0.0, 0.5), points 5302, time 711s
+DONE e2_t01 argsum 2360.199397307849 +- 2.4350903716715066e-07 points 5302
+memcap: exit 0, peak 0.33 GB of 2.00 GB cap
+exit 0

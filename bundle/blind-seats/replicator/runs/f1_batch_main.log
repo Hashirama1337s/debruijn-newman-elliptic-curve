@@ -1,0 +1,14 @@
+== runs/f1_t38_100_374.json 11:34:18
+exit 0 11:34:19
+== runs/f1_t42_100_374.json 11:34:19
+exit 0 11:34:20
+== runs/f1_t38_800_5.json 11:34:20
+exit 0 11:34:21
+== runs/f1_t38_3000_374.json 11:34:21
+exit 0 11:34:44
+== runs/f1_t38_6000_49.json 11:34:44
+exit 0 11:37:00
+== runs/f1_t38_9000_5.json 11:37:00
+exit 0 11:43:20
+BATCH_DONE
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

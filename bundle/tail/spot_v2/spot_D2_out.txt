@@ -1,0 +1,10 @@
+variant D2 N1=768 P=(2, 3, 5) kind=deformed A=3 X=1  t=19/50 eps=1/5 y=[0.374,0.49] in 16 subboxes
+x=4000     min rel margin -0.0172 at y=0.3740 | LB 0.5170 errM 0.0084 EA 0.1514 MA 0.0437 MM 0.0347 MB 0.3261 EB 0.4531  (10.0s)
+x=4500     min rel margin +0.0854 at y=0.3740 | LB 0.5313 errM 0.0074 EA 0.1371 MA 0.0455 MM 0.0257 MB 0.2828 EB 0.4163  (10.2s)
+x=5000     min rel margin +0.1670 at y=0.3740 | LB 0.5434 errM 0.0066 EA 0.1255 MA 0.0464 MM 0.0197 MB 0.2489 EB 0.3862  (10.3s)
+x=5500     min rel margin +0.2335 at y=0.3740 | LB 0.5537 errM 0.0060 EA 0.1159 MA 0.0465 MM 0.0155 MB 0.2216 EB 0.3613  (9.9s)
+x=6250     min rel margin +0.3136 at y=0.3740 | LB 0.5667 errM 0.0053 EA 0.1042 MA 0.0459 MM 0.0112 MB 0.1895 EB 0.3306  (9.6s)
+x=7500     min rel margin +0.4120 at y=0.3740 | LB 0.5839 errM 0.0045 EA 0.0895 MA 0.0436 MM 0.0070 MB 0.1514 EB 0.2922  (10.7s)
+x=9000     min rel margin +0.4955 at y=0.3740 | LB 0.5997 errM 0.0039 EA 0.0768 MA 0.0402 MM 0.0044 MB 0.1205 EB 0.2589  (9.9s)
+x=10000    min rel margin +0.5381 at y=0.3740 | LB 0.6083 errM 0.0036 EA 0.0703 MA 0.0378 MM 0.0034 MB 0.1055 EB 0.2416  (9.9s)
+memcap: exit 0, peak 0.44 GB of 8.00 GB cap

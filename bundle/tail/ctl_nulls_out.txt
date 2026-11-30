@@ -1,0 +1,11 @@
+N3 c=-1.00  J_upper 0.509931  quad 0.507411  J/quad - 1 = +0.0050 OK
+N3 c=-0.25  J_upper 0.929811  quad 0.923948  J/quad - 1 = +0.0063 OK
+N3 c=+0.10  J_upper 1.219524  quad 1.213058  J/quad - 1 = +0.0053 OK
+N3 c=+0.50  J_upper 0.714509  quad 0.709964  J/quad - 1 = +0.0064 OK
+N3 c=+2.00  J_upper 0.330948  quad 0.329577  J/quad - 1 = +0.0042 OK
+N3 c=+8.00  J_upper 0.104003  quad 0.103632  J/quad - 1 = +0.0036 OK
+N2 x=5000  margin plain +0.1481  wrong lambda_2 -9.0000  drop 9.1481  OK (>= 0.05)
+N2 x=10000  margin plain +0.5311  wrong lambda_2 -9.0000  drop 9.5311  OK (>= 0.05)
+N1: certified sign change of H_t(x) in [5000.50, 5000.75]; lemma on [x_a/2, x_b/2] x [0, 0.01]: margin upper end -311.8 -> OK (margin <= 0)
+ALL PASS
+memcap: exit 0, peak 0.59 GB of 8.00 GB cap

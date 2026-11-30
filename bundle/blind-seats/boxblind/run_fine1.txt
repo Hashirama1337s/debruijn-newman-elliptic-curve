@@ -1,0 +1,9 @@
+setup 0.0s
+x=4000 Ktable 24.5s (1674 entries) weights 140.8s nA=316794 blocks 3718/4662
+x=4000 j=0 y=[187/500,61/160] rel>=0.2273623963  (8.4s)  pieces {'ERR_M': '0.00695', 'E_A': '0.06582', 'MID_A': '0.04261', 'MID_M': '0.03105', 'rho_MID_B': '0.31003', 'rho_E_B': '0.31618'}
+x=4500 Ktable 21.3s (1674 entries) weights 135.4s nA=356383 blocks 3778/4662
+x=4500 j=0 y=[187/500,61/160] rel>=0.3035921990  (8.8s)  pieces {'ERR_M': '0.00596', 'E_A': '0.05912', 'MID_A': '0.04440', 'MID_M': '0.02284', 'rho_MID_B': '0.26873', 'rho_E_B': '0.29536'}
+x=5000 Ktable 22.4s (1674 entries) weights 137.8s nA=395973 blocks 3832/4662
+x=5000 j=0 y=[187/500,61/160] rel>=0.3638511764  (7.3s)  pieces {'ERR_M': '0.00522', 'E_A': '0.05371', 'MID_A': '0.04522', 'MID_M': '0.01736', 'rho_MID_B': '0.23641', 'rho_E_B': '0.27823'}
+DONE 506.8s
+memcap: exit 0, peak 0.56 GB of 8.00 GB cap

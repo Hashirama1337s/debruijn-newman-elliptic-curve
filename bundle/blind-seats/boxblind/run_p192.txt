@@ -1,0 +1,17 @@
+setup 0.1s
+x=4000 Ktable 7.8s (833 entries) weights 32.0s nA=316794 blocks 2272/2745
+x=4000 j=0 y=[187/500,61/160] rel>=0.2228099743  (2.8s)  pieces {'ERR_M': '0.00695', 'E_A': '0.06590', 'MID_A': '0.04318', 'MID_M': '0.03251', 'rho_MID_B': '0.31246', 'rho_E_B': '0.31619'}
+x=4500 Ktable 5.7s (833 entries) weights 28.9s nA=356383 blocks 2303/2745
+x=4500 j=0 y=[187/500,61/160] rel>=0.2996649886  (2.8s)  pieces {'ERR_M': '0.00596', 'E_A': '0.05919', 'MID_A': '0.04500', 'MID_M': '0.02399', 'rho_MID_B': '0.27083', 'rho_E_B': '0.29537'}
+x=5000 Ktable 6.8s (833 entries) weights 32.6s nA=395973 blocks 2330/2745
+x=5000 j=0 y=[187/500,61/160] rel>=0.3604044536  (3.1s)  pieces {'ERR_M': '0.00522', 'E_A': '0.05377', 'MID_A': '0.04583', 'MID_M': '0.01827', 'rho_MID_B': '0.23826', 'rho_E_B': '0.27824'}
+x=6000 Ktable 6.6s (833 entries) weights 33.3s nA=475151 blocks 2376/2745
+x=6000 j=0 y=[187/500,61/160] rel>=0.4511289446  (3.2s)  pieces {'ERR_M': '0.00420', 'E_A': '0.04552', 'MID_A': '0.04563', 'MID_M': '0.01140', 'rho_MID_B': '0.19068', 'rho_E_B': '0.25144'}
+x=9000 Ktable 6.6s (833 entries) weights 34.3s nA=712687 blocks 2480/2745
+x=9000 j=0 y=[187/500,61/160] rel>=0.6052841959  (3.4s)  pieces {'ERR_M': '0.00268', 'E_A': '0.03124', 'MID_A': '0.03965', 'MID_M': '0.00396', 'rho_MID_B': '0.11516', 'rho_E_B': '0.20202'}
+x=25000 Ktable 5.9s (833 entries) weights 37.6s nA=1979544 blocks 2742/2745
+x=25000 j=0 y=[187/500,61/160] rel>=0.8233343753  (3.6s)  pieces {'ERR_M': '0.00098', 'E_A': '0.01130', 'MID_A': '0.01604', 'MID_M': '0.00025', 'rho_MID_B': '0.02966', 'rho_E_B': '0.11843'}
+x=124000 Ktable 5.8s (833 entries) weights 39.5s nA=2000000 blocks 2745/2745
+x=124000 j=0 y=[187/500,61/160] rel>=0.9409031778  (3.7s)  pieces {'ERR_M': '0.00023', 'E_A': '0.00178', 'MID_A': '0.00184', 'MID_M': '0.00000', 'rho_MID_B': '0.00255', 'rho_E_B': '0.05268'}
+DONE 306.4s
+memcap: exit 0, peak 0.50 GB of 8.00 GB cap

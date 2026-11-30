@@ -1,0 +1,1 @@
+PRED_E3 (written in the sealing minute from pred_e3v3_1..14.txt): 41 grid points x = 4996..5000 step 1/10; n_PARI = 5 sign changes; brackets [('4996.2', '4996.3'), ('4997.1', '4997.2'), ('4998', '4998.1'), ('4998.8', '4998.9'), ('4999.7', '4999.8')]; min |H| on grid 0.000e+00, max 0.000e+00; H(4996) +, H(5000) -

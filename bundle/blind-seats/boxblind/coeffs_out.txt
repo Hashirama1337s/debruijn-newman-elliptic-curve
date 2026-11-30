@@ -1,0 +1,6 @@
+rounding residuals 4.440892098500626e-15 2.9274360713316128e-12
+a_1..a_13 [1, -2, -1, 2, 1, 2, -2, 0, -2, -2, 1, -2, 4]
+sha256 95c49f106ab8b3de7cb2e72025af239db822bb18d9cfb503344b21b9926595ca
+hecke spot mismatches 0
+hasse violations 0
+memcap: exit 0, peak 0.63 GB of 8.00 GB cap

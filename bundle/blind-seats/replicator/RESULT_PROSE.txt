@@ -1,0 +1,87 @@
+# ec-dbn-blind: blind second evaluation of H_t(z) for the newform 11.2.a.a
+
+Seat: blind replicator, 2026-11-29. Nothing published.
+
+## Disclosures first (brief hygiene)
+- Read: lab DOCTRINE.md (all of it) and <LAB>/REPLICATOR-SPEC.md. Nothing else in <LAB>/ was opened.
+  No forbidden folder was opened. A directory listing of <SEATS>/ showed the folder names
+  ec-dbn-gate/ and ec-dbn-twin/; I opened neither.
+- Public pages opened: LMFDB L-function 2-11-1.1-c1-0-0 (L(1) ~ 0.2538418608, first zero 6.36261389471, root number +1)
+  and LMFDB newform 11.2.a.a (Fricke sign -1, eta quotient eta(z)^2 eta(11z)^2). Used only as controls.
+- What the spec handed me beyond the object definition: the size estimate |H| ~ e^{-pi x/4} (used only to set the
+  working precision; every reported magnitude is computed, none assumed), the form of Phi with an unknown constant C
+  (I derived C myself, below), and the PARI relation with the factor 2 (I checked it numerically). The spec gives no
+  target values. The spec's point list replaces the brief's defaults; I also computed the three brief defaults that
+  are not in the spec (3000+0.4i, 6500+0.374i, 9000+0.49i), using F2 only.
+
+## Conventions (every choice written down)
+- Curve: Cremona 11a1, y^2 + y = x^3 - x^2 - 10x - 20, PARI ellinit([0,-1,1,-10,-20]).
+- a_n: from the eta product q prod (1-q^n)^2 (1-q^{11n})^2 (pentagonal theorem plus flint fmpz_poly products). It equals
+  PARI ellan for every n <= 6000 (control C1).
+- Analytic normalisation lambda_n = a_n/sqrt n; xi(s) = (sqrt11/2pi)^s Gamma(s+1/2) L(s); s = (1+iz)/2 (Dobner z-scale).
+- PARI lfunlambda(E, w) = 2 (sqrt11/2pi)^w Gamma(w) L(E,w). The factor 2 is Gamma_R(w) Gamma_R(w+1) = 2 (2pi)^{-w} Gamma(w).
+  Checked: lfunlambda(s+1/2) = 2 (sqrt11/2pi)^{1/2} xi(s), with xi from my own Dirichlet sum.
+- Readout: Hrep_0(z) = lfunlambda(1 + iz/2)/2 = (sqrt11/2pi)^{1/2} xi((1+iz)/2), and
+  Hrep_t(z) = int_R e^{t u^2} Phi(u) e^{izu} du. t is exact (19/50, 21/50), and so are x and y (e.g. 0.374 = 374/1000).
+- The constant C in Phi is 1. Derivation: by the Mellin transform,
+  int_0^inf f(iy/sqrt11) y^{w-1} dy = sum a_n Gamma(w) (2 pi n/sqrt11)^{-w} = (sqrt11/2pi)^w Gamma(w) L(E,w) = lfunlambda(w)/2.
+  Put w = 1 + iz/2 and y = e^{2u}. Then y^{w-1} dy = 2 e^{2u} e^{izu} du, so
+  Hrep_0(z) = int_R 2 e^{2u} f(i e^{2u}/sqrt11) e^{izu} du, i.e. Phi(u) = 2 e^{2u} sum a_n exp(-2 pi n e^{2u}/sqrt11), C = 1.
+- Phi is even: Phi(-u) = Phi(u) is f(i/(sqrt11 y)) = y^2 f(iy/sqrt11). That is the Fricke involution with eigenvalue
+  w_11 = -1 (LMFDB "Fricke sign -1"; root number +1). Cited, and checked numerically to 300 bits (control C2).
+- Coefficient bound used in the tail bounds: |a_n| <= d(n) sqrt n <= 2n (Hasse plus multiplicativity; d(n) <= 2 sqrt n).
+
+## Method
+Two independent routes. They share no code and no library: F1 runs in WSL on PARI 2.17.4 via cypari2, F2 runs on Windows
+on python-flint 0.9 / Arb. Neither uses a contour shift for evaluation, nor any eta-function SL2(Z) reduction.
+
+F1 (Gaussian average of PARI): Hrep_t(x+iy) = (4 pi t)^{-1/2} int e^{-v^2/4t} Hrep_0(x + i(y-v)) dv. The argument passed
+to lfunlambda is 1 - (y-v)/2 + ix/2. Trapezoid rule on the symmetric window |v| <= 16 (about 26 sqrt t), step 1/20
+(641 nodes). Precision 60 digits, then repeated at 80 digits with step 1/10. Above height 400, lfuninit(L,[1,9,x/2+4])
+is used. It agreed with plain lfunlambda to all digits at the window edges at height 4500 (control).
+- Step error: by Poisson summation the trapezoid sum equals sum_k e^{-t(2 pi k/h)^2} H_t(z - 4 pi t k/h) exactly.
+  At h = 1/20 the k = 1 term is about e^{-6000} relative, so it is negligible. The sub-sums with steps 2h and 4h
+  (same nodes) differ from the main sum only by the end-node effect of the truncated window (next item).
+- Window error: the V = 13 sub-sum minus the V = 16 sum, scaled by the Gaussian ratio exp(-(16^2-13^2)/4t + 3a),
+  a = (1/2) ln(sqrt11 x/(4 pi)), estimates the tail beyond 16 (RESULTS.json key V16_tail_estimate_rel). This tail, not
+  PARI precision, is what limits F1: it grows with x because |Hrep_0| grows like x^{|v|/2} off the axis. The 60- and
+  80-digit F1 runs both sit at the same distance from F2, and that distance matches the tail estimate at every point.
+- F1 is not certified: PARI's lfunlambda carries no error bound. Its accuracy is shown by the 60/80-digit comparison
+  and by the comparison with F2.
+
+F2 (real-line Fourier quadrature from the q-expansion, Arb balls): H = h [Phi(0) + 2 sum_{j>=1} e^{t u_j^2} Phi(u_j) cos(z u_j)],
+with u_j = j/m on the real line, using the evenness of Phi. Phi is evaluated by Horner in q = exp(-2 pi e^{2u}/sqrt11).
+The working precision is log2(1/|H|) + about 230 to 800 bits; at x = 9000 that is 10500 or 11000 bits. Every error
+term is added to the ball, so the radius is rigorous:
+ (a) Arb rounding, automatic;
+ (b) the q-series tail at each node, bounded by sum_{n>M} 2n r^n;
+ (c) the omitted nodes |u| > U, bounded by a log-concave majorant (ratio test checked);
+ (d) aliasing. By Poisson summation the trapezoid error is exactly sum_{k!=0} H_t(z - 2 pi k m). Each term is bounded
+     by |H_t(X+iY)| <= e^{-theta|X|} * 2 int_0^inf e^{t u^2+|Y|u} 4 e^{2u} rho/(1-rho)^2 du, with theta = pi/4 - 0.01 and
+     rho = exp(-2 pi e^{2u} sin(0.02)/sqrt11). The integral is bounded rigorously on a grid of step 1/200. The contour
+     shift is used only inside this bound, never to evaluate H.
+The step 1/m is chosen so that 2 pi m exceeds x + (P ln 2 + margin)/theta. That puts the alias terms below 2^{-P}.
+F2 is computed twice for every point, with a different precision, step and cut-off (the "variant" runs).
+
+Zeros: F2 scans Hrep_{19/50}(x) on an exact rational grid, then bisects to brackets of width 1/500 (main run) or 1/1000
+(variant run). Signs count only when the ball, widened by the alias and node-tail slack, excludes 0. F1 independently
+re-evaluates the sign at every bracket endpoint. On [5,15], F1 also ran its own grid scan with step 1/20.
+
+## Convergence and trusted digits
+- F2: the main and variant balls overlap at every point. The internal relative radii are at most about 1.3e-93 (worst
+  case x = 9000; see the table for absolute radii), so all 40 printed digits are certified. The comparison rule needs only 1e-25.
+- F1 vs F2: they agree to all printed 60 digits at x <= 100, and to about 5e-58 at x = 800, 2e-54 at 3000, 5e-52 at
+  6000 and 4e-51 at 9000. That matches F1's own window-tail estimate (7e-58, 3e-54, 7e-52, 6e-51). The 80-digit run
+  (step 1/10) sits at the same level. So F1 independently confirms at least 50 significant digits at every point.
+- Digits I trust: 40 significant digits for every reported value (certified by F2, confirmed by F1 to at least 50).
+
+## Surprises and incidents
+- Instrument bug, found and fixed before any result was used: the first large-x F2 run computed e^{izu_j} by repeated
+  complex multiplication. Arb's rectangular complex balls inflate the radius by up to sqrt2 per product, so the balls
+  at x >= 6500 were too wide to fix a single digit. The results were never wrong, only uninformative.
+  Fix: restart from an exact exponential every 32 nodes. That run is kept as runs/SUPERSEDED_*.
+- Two parenthesisation bugs in the PARI control script (a string-built expression 'a+bI/(c)') made two controls print
+  nonsense on the first run. They were fixed before the controls were used; the rerun passes.
+- Control C3 at z = 3000+0.374i shows a relative difference of 3.5e-69, against about 1e-90 at the other points. That is
+  the F2 ball radius of that control run (precision margin about 69 digits by design), not a disagreement.
+- The heat flow at t = 19/50 moves the first zero from z = 2 x 6.3626... = 12.725 (t = 0) to x ~ 12.114.

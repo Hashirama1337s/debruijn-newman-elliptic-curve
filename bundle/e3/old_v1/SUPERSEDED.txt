@@ -1,0 +1,2 @@
+v1 (lfuninit over |Im| <= 2502) gave 0.E-58: lfuninit accuracy is absolute relative to low-height values, useless at height 2500 (|Lambda| ~ 1e-1705). Superseded by pred_e3v2 (direct lfunlambda).
+CORRECTION (lead, later the same hour): the 0.E-58 here was most likely the same inexact-zero accumulator bug found in old_check/ (s = 0. in H(x, y)), not a lfuninit accuracy limit. Not re-tested; v1 stays superseded.

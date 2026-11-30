@@ -1,0 +1,12 @@
+# Scorecard: de Bruijn-Newman bound for the curve 11a
+
+| Test | Verdict | Measured | Sealed |
+|---|---|---|---|
+| E4: bar-e4-xcheck.md, verdict_e4.py, pred_high.txt<br>⚠ disclosed slip: walker resume path not exercised (no resume used; launch-check warning #115); blind file layout seen<br>⚠ instrument: STALE: wind_low.json is older than the last edit of instrument blind_adapter.py (written 12:07, inst (+1 more) | 🟢 HOLD<br>🟢 P1 🟢 P2 🟢 P3 🟢 P3b 🟢 P4 🟢 P4b 🟢 P5 🟢 P6 | 10/10 ball overlaps vs blind Arb balls; worst rel gap 4.0e-34 (floor 1e-16); win | 2026-11-29 `2ad8985b8d` |
+| E1: bar-e1-tail.md, verdict_e1.py<br>⚠ disclosed slip: P2,P3,P6 seen before the seal (disclosed); P5 sanity null descriptive only<br>⚠ instrument: result file predates the seal: ctl_e1_out.json | 🟢 HOLD<br>🟢 P1 🟢 P2 🟢 P3 🟢 P4 🟢 P6 | sweep T in [2500,1e12] (x 5000..2e12): 694 T-boxes x 16 y-subboxes, all margins  | 2026-11-29 `446a37f433` |
+| E0: bar-e0-probe.md, verdict_e0.py<br>⚠ disclosed slip: P1 is confirmation only (values disclosed, #127); rate measured under concurrent load | 🟢 HOLD<br>🟢 P1 🟢 P2 | P1 confirm 0.15 rule at X=5000: +0.1670 +0.2335 +0.3136 +0.4120 +0.5381; P2 rate | 2026-11-29 `4a8ce36e5e` |
+| E5: bar-e5-boxblind.md, verdict_e5.py, compare_e5.py<br>↳ amended: bar-e5-boxblind-amend1.md, verdict_e5a1.py `88257d677c`<br>⚠ disclosed slip: parent P0-P3 withdrawn unscored by amend1 88257d677c (blind derived its own E_A/E_B; saw printed mar | 🟢 HOLD<br>🟢 P0a 🟢 A 🟢 B 🟢 C 🟢 P4 | amend1 rule: both certify rel>0 at x=5000,6000,9000,25000,124000 (ours 0.1674..0 | 2026-11-29 `44115d1905` |
+| E2: bar-e2-main.md, pieces_e2.txt, verdict_e2.py, cert_combine_e2.py, negtests_e2.py<br>↳ amended: bar-e2-main-amend1.md, verdict_e2a.py, cert_combine_e2a.py,  `b01b358ea8` | 🟢 HOLD | BAR-E2 main walk: H_{19/50}(11a) has no zeros in [0,5000]x[0.374,0.5]; 50/50 wal | 2026-11-29 `16ed9a10d6` |
+| E3: bar-e3-highx.md, score_e3.py, pred_e3.txt, lab_h_5000_half.json, pred_e3v3_1.txt<br>⚠ disclosed slip: two PARI instrument faults before the seal (inexact-zero accumulator), disclosed in the bar | 🟢 HOLD<br>🟢 P0 🟢 P1 🟢 P2 🟢 P3 🟢 P4 | winding 5 (argsum 10pi +- 5.4e-27, 85 points) = PARI 5 sign changes on [4996,500 | 2026-11-29 `11be696a5e` |
+
+6 HOLD · 0 FAILED · 0 VOID · 0 open. Every row was sealed (hashed) before its run; FAILED rows are results, not deletions. Verify: `python lab.py verify`.

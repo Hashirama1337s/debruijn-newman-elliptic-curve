@@ -1,0 +1,2 @@
+Pre-release checker (prepub_lint) run on the whole repository, version 1.0 (staged), 2026-11-29:
+prepub_lint: 0 finding(s)

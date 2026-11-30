@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use these results, proofs or tools, please cite them as below. Text and data: CC BY 4.0. Code (all .py, .gp, .sh and .lean files): MIT."
+title: "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11a"
+authors:
+  - name: "Moki & Julio"
+version: "1.0"
+repository-code: "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve"
+license: CC-BY-4.0
+keywords:
+  - de Bruijn-Newman constant
+  - heat flow
+  - elliptic curves
+  - L-functions of modular forms
+  - weight 2 newforms
+  - eta products
+  - certified winding number
+  - interval arithmetic
+  - ball arithmetic
+  - computer-assisted proof
+  - number theory
+  - zeros of L-functions
+abstract: >-
+  For the L-function of the elliptic curve 11a (newform 11.2.a.a = eta(z)^2 eta(11z)^2) we prove that the
+  de Bruijn-Newman constant satisfies 0 <= Lambda <= 19/50 + (374/1000)^2/2 = 0.449938 in the z-scale of Polymath15
+  and Dobner (s = (1 + iz)/2, classical bound 1/2; in the x = z/2 scale of Andrade-Chang-Miller this reads 0.1124845).
+  The proof uses de Bruijn's strip theorem twice around a computer proof that H_{19/50} has no zeros with
+  0.374 <= Im z <= sqrt(6)/5: a certified winding number on [0, 5000] x [0.374, 0.5] (50 walks, 73,995 ball
+  evaluations) and an explicit right-tail lemma checked in interval arithmetic in 694 boxes up to x = 2e12, with a
+  monotone bound beyond. Every computation was pre-registered (sealed) and settled HOLD. Reviewed by AI referee seats
+  only, not by a human expert. At a dated search floor (arXiv through 2026-11-04, Zenodo through 2026-11-29) it is the
+  first explicit bound below 1/2 for a newform of weight 2 or more. It bears on neither the Birch and Swinnerton-Dyer
+  conjecture nor the Riemann hypothesis.
+references:
+  - type: software
+    title: "Explicit de Bruijn–Newman bounds below 1/2 in degree 2, and a product lemma for Dedekind zeta functions"
+    authors:
+      - name: "Moki & Julio"
+    version: "1.0.1"
+    doi: "10.5281/zenodo.24318337"

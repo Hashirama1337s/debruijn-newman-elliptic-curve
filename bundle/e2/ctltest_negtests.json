@@ -1,0 +1,68 @@
+{
+ "tests": {
+  "N0": {
+   "holds": true,
+   "target": null,
+   "target_failed": null,
+   "as_required": true,
+   "fails": []
+  },
+  "N1": {
+   "holds": false,
+   "target": "walks",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "walks: ct_b01 missing output",
+    "coverage: bottom edge not tiled exactly once"
+   ]
+  },
+  "N2": {
+   "holds": false,
+   "target": "coverage",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "coverage: bottom edge not tiled exactly once"
+   ]
+  },
+  "N3": {
+   "holds": false,
+   "target": "coverage",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "coverage: duplicate piece names",
+    "coverage: bottom edge not tiled exactly once"
+   ]
+  },
+  "N4": {
+   "holds": false,
+   "target": "chains",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "chains: ct_b01 checkpoint chain does not match its 2 sub-segments or its JSON"
+   ]
+  },
+  "N5": {
+   "holds": false,
+   "target": "chains",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "chains: ct_b01 checkpoint chain does not match its 2 sub-segments or its JSON"
+   ]
+  },
+  "N6": {
+   "holds": false,
+   "target": "params",
+   "target_failed": true,
+   "as_required": true,
+   "fails": [
+    "params: ct_b01 (t=21/50 c=30.0 path=5,187/500;50,187/500)"
+   ]
+  }
+ },
+ "all_as_required": true
+}

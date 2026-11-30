@@ -1,0 +1,7 @@
+setup 0.0s
+x=25000 Ktable 21.7s (1674 entries) weights 171.4s nA=1979544 blocks 4656/4662
+x=25000 j=0 y=[187/500,61/160] rel>=0.8237557017  (10.3s)  pieces {'ERR_M': '0.00098', 'E_A': '0.01129', 'MID_A': '0.01588', 'MID_M': '0.00023', 'rho_MID_B': '0.02944', 'rho_E_B': '0.11843'}
+x=124000 Ktable 21.5s (1674 entries) weights 172.1s nA=2000000 blocks 4662/4662
+x=124000 j=0 y=[187/500,61/160] rel>=0.9409389672  (9.6s)  pieces {'ERR_M': '0.00023', 'E_A': '0.00178', 'MID_A': '0.00183', 'MID_M': '0.00000', 'rho_MID_B': '0.00254', 'rho_E_B': '0.05268'}
+DONE 406.6s
+memcap: exit 0, peak 0.58 GB of 8.00 GB cap

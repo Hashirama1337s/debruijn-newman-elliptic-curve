@@ -1,0 +1,3 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+{"signs": "+--++--+", "sign_changes": [[8996.7075, 8996.70875], [8997.52625, 8997.5275], [8998.3625, 8998.36375], [8999.2025, 8999.20375]], "seconds": 522.624696969986}
+memcap: exit 0, peak 0.01 GB of 8.00 GB cap

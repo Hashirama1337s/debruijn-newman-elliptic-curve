@@ -1,0 +1,8 @@
+BUILD xb=25 nodes=353 secs=0.9
+sub-segment 1/4 done, end (15.0, -0.2), points 29, time 1s
+sub-segment 2/4 done, end (15.0, 0.2), points 31, time 1s
+sub-segment 3/4 done, end (5.0, 0.2), points 58, time 2s
+sub-segment 4/4 done, end (5.0, -0.2), points 60, time 2s
+DONE wind_low argsum 6.283185307179586 +- 3.357577724577574e-17 points 60
+memcap: exit 0, peak 0.02 GB of 8.00 GB cap
+exit 0

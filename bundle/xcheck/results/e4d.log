@@ -1,0 +1,8 @@
+BUILD xb=9000 nodes=77825 secs=36.5
+sub-segment 1/4 done, end (9000.0, -0.5), points 34, time 97s
+sub-segment 2/4 done, end (9000.0, 0.5), points 47, time 114s
+sub-segment 3/4 done, end (8996.0, 0.5), points 80, time 158s
+sub-segment 4/4 done, end (8996.0, -0.5), points 90, time 177s
+DONE wind_high argsum 25.132741228718345 +- 9.22277570387617e-27 points 90
+memcap: exit 0, peak 0.32 GB of 8.00 GB cap
+exit 0

@@ -1,0 +1,13 @@
+{
+ "Lam_T1_lower": "13.4960458",
+ "P1_upper": "2.151e-26",
+ "P2_upper": "5.276e-11",
+ "P3_upper": "0.2335",
+ "P4_upper": "1.333e-24",
+ "P5_upper": "6.629e-5",
+ "P6_upper": "7.113e-25",
+ "P7_upper": "9.507e-7",
+ "one_minus_P1_P2_lower": "0.99999999994",
+ "P3_to_P7_sum_upper": "0.23354",
+ "RESULT": true
+}

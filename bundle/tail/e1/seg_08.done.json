@@ -1,0 +1,13 @@
+{
+ "seg": [
+  100000.0,
+  1000000.0
+ ],
+ "done": true,
+ "boxes": 77,
+ "instrument_sha256": {
+  "tail_ec.py": "7885c596201bdff75b4672a5a59f1ad930f9a892886ac21049201d4d1dcae09c",
+  "sweep_e1.py": "ed5c227b34c163eed718c0cfc88374ccdaaa9b5e44d219a815ff19241dfe74d7"
+ },
+ "secs_this_run": 337.7766089439392
+}

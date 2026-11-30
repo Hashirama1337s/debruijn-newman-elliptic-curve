@@ -1,0 +1,13 @@
+   two-sided: | true 87.95 - e^{tRe a^2}|D| 91.68 | = 3.729 <= ERR 43.67 : OK
+x=4500 y=0.374  log|H| cert = -3524.3517   lemma lower bound log = -3527.1255   OK   | |D(s'')| = 0.9910  LB = 0.5314  e^{tRe a^2}|D| = 91.68  true |int w xi|/|gamma(S0)| = 87.95  margin = 5.49  (build 13s)
+   two-sided: | true 90.37 - e^{tRe a^2}|D| 92.04 | = 1.672 <= ERR 24.97 : OK
+x=4500 y=0.490  log|H| cert = -3523.9140   lemma lower bound log = -3525.1126   OK   | |D(s'')| = 0.9948  LB = 0.5645  e^{tRe a^2}|D| = 92.04  true |int w xi|/|gamma(S0)| = 90.37  margin = 27.26  (build 13s)
+   two-sided: | true 95.81 - e^{tRe a^2}|D| 100.5 | = 4.709 <= ERR 53.37 : OK
+x=6000 y=0.374  log|H| cert = -4702.1657   lemma lower bound log = -4703.5548   OK   | |D(s'')| = 0.7321  LB = 0.5627  e^{tRe a^2}|D| = 100.5  true |int w xi|/|gamma(S0)| = 95.81  margin = 23.89  (build 26s)
+   two-sided: | true 99.76 - e^{tRe a^2}|D| 101.8 | = 1.995 <= ERR 29.78 : OK
+x=6000 y=0.490  log|H| cert = -4701.6980   lemma lower bound log = -4702.3610   OK   | |D(s'')| = 0.7411  LB = 0.5913  e^{tRe a^2}|D| = 101.8  true |int w xi|/|gamma(S0)| = 99.76  margin = 51.41  (build 26s)
+   two-sided: | true 306.1 - e^{tRe a^2}|D| 324.2 | = 18.13 <= ERR 72.37 : OK
+x=9000 y=0.374  log|H| cert = -7056.9201   lemma lower bound log = -7058.3241   OK   | |D(s'')| = 1.3180  LB = 0.5998  e^{tRe a^2}|D| = 324.2  true |int w xi|/|gamma(S0)| = 306.1  margin = 75.18  (build 28s)
+   two-sided: | true 313.7 - e^{tRe a^2}|D| 321.1 | = 7.436 <= ERR 38.91 : OK
+x=9000 y=0.490  log|H| cert = -7056.4448   lemma lower bound log = -7057.4526   OK   | |D(s'')| = 1.3054  LB = 0.6236  e^{tRe a^2}|D| = 321.1  true |int w xi|/|gamma(S0)| = 313.7  margin = 114.5  (build 28s)
+memcap: exit 0, peak 1.02 GB of 8.00 GB cap

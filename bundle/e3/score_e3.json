@@ -1,0 +1,14 @@
+{
+ "items": {
+  "P0_instrument_check": true,
+  "P1_winding_eq_PARI": true,
+  "P2_resolved": true,
+  "P3_refusal": true,
+  "P4_parity": true
+ },
+ "n_pari": 5,
+ "winding": 5,
+ "rel_check": 1.9928198409088082e-18,
+ "verdict": "HOLDS",
+ "expected_false": []
+}

@@ -1,0 +1,1 @@
+4   (lead's sealed prediction for BAR-E4 P4b: sign changes of H_{19/50} on [8996,9000] from calib/zscan_high.json, step 1/50, brackets 8996.70-.72, 8997.52-.54, 8998.36-.38, 8999.20-.22)

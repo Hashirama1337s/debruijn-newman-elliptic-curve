@@ -1,0 +1,7 @@
+
+ Top : 704be8400000   Bottom : 704be7c5ee00   Current stack : 704be83fffb8
+ Used :                         9  long words  (0 K)
+ Available :                    999991  long words  (7808 K)
+ Occupation of the PARI stack :   0  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+  *** lfuninit: Warning: increasing stack size to 16COUNT 0
+CHECK H(5000 + i/2) = 0.E-58 - 1.722610465935437876033831497671388411710 E-1702*I

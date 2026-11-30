@@ -1,0 +1,9 @@
+{
+ "items": {
+  "A1_combine_holds_with_paths_and_form": true,
+  "A2_same_numbers_as_sealed_run": true,
+  "A3_negtests_N0_to_N7": true
+ },
+ "verdict": "HOLDS",
+ "expected_false": []
+}

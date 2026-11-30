@@ -1,0 +1,12 @@
+{
+ "items": {
+  "P0a_frozen_code": true,
+  "P0a_at_least_5_boxes_x_ge_5000": true,
+  "A_both_certify_x_ge_5000": true,
+  "B_shared_pieces_within_tol": true,
+  "C_EA_EB_ours_ge_blind": true,
+  "P4_null_caught": true
+ },
+ "verdict": "HOLDS",
+ "expected_false": []
+}

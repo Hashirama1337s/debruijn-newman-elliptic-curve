@@ -1,0 +1,1 @@
+7-point pieces stopped at ~5 min (2.5 min/point under load: would exceed the 10-min piece budget). Superseded by 3-point pieces pred_e3v3_*. Partial stdout kept here.

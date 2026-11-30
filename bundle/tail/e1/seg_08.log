@@ -1,0 +1,8 @@
+budget used: 27 boxes, at T = 215050.9466853256; rerun to resume
+memcap: exit 3, peak 0.44 GB of 8.00 GB cap
+resuming at T = 215050.9466853256 after 27 boxes
+budget used: 56 boxes, at T = 524923.7756012683; rerun to resume
+memcap: exit 3, peak 0.44 GB of 8.00 GB cap
+resuming at T = 524923.7756012683 after 56 boxes
+DONE segment [100000.0, 1000000.0]: 77 boxes
+memcap: exit 0, peak 0.44 GB of 8.00 GB cap

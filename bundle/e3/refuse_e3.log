@@ -1,0 +1,6 @@
+BUILD xb=5000 nodes=36865 secs=21.0
+Traceback (most recent call last):
+  File "<LAB-WIN>\e3\cert_wind_ec.py", line 100, in <module>
+    raise RuntimeError("cannot certify step at (%s, %s): hlow=%g" % (cx, cy, hlow))
+RuntimeError: cannot certify step at (209558891133/41943040, 0): hlow=1.9969e-29
+memcap: exit 1, peak 0.16 GB of 2.00 GB cap

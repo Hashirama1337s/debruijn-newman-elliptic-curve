@@ -1,0 +1,15 @@
+{
+ "items": {
+  "P1_walks_done": true,
+  "P2_winding_zero": true,
+  "P3_coverage_exact": true,
+  "P4_checkpoint_chains_and_params": true,
+  "P5_low_control_winding_1": true,
+  "P6_negative_tests": true
+ },
+ "core_hours": 14.240443297492133,
+ "projection": 11.270687568654756,
+ "P7_in_band": true,
+ "verdict": "HOLDS",
+ "expected_false": []
+}

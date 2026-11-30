@@ -1,0 +1,30 @@
+{
+ "points": [
+  "t=19/50 z=10+0.2i  overlap=True  rel.gap=6.867e-41  own rel_rad=8.516e-20 | NULL overlap=False rel.gap=0.1251",
+  "t=19/50 z=100+0.374i  overlap=True  rel.gap=5.619e-41  own rel_rad=1.106e-28 | NULL overlap=False rel.gap=6.722e+6",
+  "t=19/50 z=800+0.5i  overlap=True  rel.gap=2.449e-35  own rel_rad=4.292e-28 | NULL overlap=False rel.gap=2.401e+20",
+  "t=19/50 z=3000+0.374i  overlap=True  rel.gap=4.039e-34  own rel_rad=1.560e-29 | NULL overlap=False rel.gap=5.345e+18",
+  "t=19/50 z=6000+0.49i  overlap=True  rel.gap=6.842e-35  own rel_rad=1.396e-26 | NULL overlap=False rel.gap=1.028e+18",
+  "t=19/50 z=9000+0.374i  overlap=True  rel.gap=3.041e-34  own rel_rad=3.993e-29 | NULL overlap=False rel.gap=2.742e+17",
+  "t=19/50 z=9000+0.5i  overlap=True  rel.gap=6.448e-35  own rel_rad=2.814e-29 | NULL overlap=False rel.gap=1.638e+17",
+  "t=0/1 z=12.7+0.1i  overlap=True  rel.gap=5.066e-41  own rel_rad=2.339e-18 | NULL overlap=False rel.gap=0.2727",
+  "t=0/1 z=50+0.3i  overlap=True  rel.gap=5.509e-41  own rel_rad=4.632e-36 | NULL overlap=False rel.gap=364.4",
+  "t=21/50 z=100+0.374i  overlap=True  rel.gap=7.392e-41  own rel_rad=9.761e-29 | NULL overlap=False rel.gap=5.814e+6"
+ ],
+ "items": {
+  "P1_overlap_all_points": true,
+  "P2_worst_rel_gap_le_1e-16": true,
+  "P3_low_winding_eq_blind": true,
+  "P3b_low_winding_eq_lead_prediction": true,
+  "P4_high_winding_eq_blind": true,
+  "P4b_high_winding_eq_lead_prediction": true,
+  "P5_null_crosscheck_fails": true,
+  "P6_time_cap": true
+ },
+ "worst_rel_gap": "4.03867e-34",
+ "null_fail_points": 10,
+ "winding_low": 1,
+ "winding_high": 4,
+ "verdict": "HOLDS",
+ "expected_false": []
+}

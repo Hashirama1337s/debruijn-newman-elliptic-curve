@@ -1,0 +1,28 @@
+C1 AFE L(1/2) = 0.25384186085591068434  LMFDB 0.25384186085591068434  err 0.0
+C2 cell 0 c=-1/10 K_upper=6.000431e-01 quad(max of 4 corners)=5.915168e-01 ratio 1.01441
+C2 cell 0 c=3/10 K_upper=7.694320e+00 quad(max of 4 corners)=7.551600e+00 ratio 1.01890
+C2 cell 0 c=2 K_upper=9.113474e+05 quad(max of 4 corners)=8.924241e+05 ratio 1.02120
+C2 cell 0 c=8 K_upper=1.161188e+27 quad(max of 4 corners)=1.157531e+27 ratio 1.00316
+C2 cell 6 c=-1/10 K_upper=6.000356e-01 quad(max of 4 corners)=5.915168e-01 ratio 1.01440
+C2 cell 6 c=-1/2 K_upper=2.049454e-02 quad(max of 4 corners)=2.006479e-02 ratio 1.02142
+C2 cell 6 c=3/10 K_upper=7.694435e+00 quad(max of 4 corners)=7.551600e+00 ratio 1.01891
+C2 cell 6 c=2 K_upper=9.113614e+05 quad(max of 4 corners)=8.924243e+05 ratio 1.02122
+C2 cell 6 c=8 K_upper=1.161209e+27 quad(max of 4 corners)=1.157534e+27 ratio 1.00317
+C2 cell 14 c=-1/10 K_upper=6.000476e-01 quad(max of 4 corners)=5.915168e-01 ratio 1.01442
+C2 cell 14 c=-1/2 K_upper=2.049418e-02 quad(max of 4 corners)=2.006479e-02 ratio 1.02140
+C2 cell 14 c=3/10 K_upper=7.694589e+00 quad(max of 4 corners)=7.551600e+00 ratio 1.01893
+C2 cell 14 c=2 K_upper=9.113801e+05 quad(max of 4 corners)=8.924248e+05 ratio 1.02124
+C2 cell 14 c=8 K_upper=1.161237e+27 quad(max of 4 corners)=1.157540e+27 ratio 1.00319
+C2 cell 20 c=-1/10 K_upper=6.000566e-01 quad(max of 4 corners)=5.915168e-01 ratio 1.01444
+C2 cell 20 c=-1/2 K_upper=2.049448e-02 quad(max of 4 corners)=2.006479e-02 ratio 1.02142
+C2 cell 20 c=3/10 K_upper=7.694705e+00 quad(max of 4 corners)=7.551600e+00 ratio 1.01895
+C2 cell 20 c=2 K_upper=9.113942e+05 quad(max of 4 corners)=8.924253e+05 ratio 1.02126
+C2 cell 20 c=8 K_upper=1.161259e+27 quad(max of 4 corners)=1.157544e+27 ratio 1.00321
+C2 cell 27 c=-1/10 K_upper=6.000671e-01 quad(max of 4 corners)=5.915168e-01 ratio 1.01445
+C2 cell 27 c=-1/2 K_upper=2.049484e-02 quad(max of 4 corners)=2.006479e-02 ratio 1.02143
+C2 cell 27 c=3/10 K_upper=7.694840e+00 quad(max of 4 corners)=7.551601e+00 ratio 1.01897
+C2 cell 27 c=2 K_upper=9.114108e+05 quad(max of 4 corners)=8.924259e+05 ratio 1.02127
+C2 cell 27 c=8 K_upper=1.161284e+27 quad(max of 4 corners)=1.157549e+27 ratio 1.00323
+C3 max ratios None None
+DONE
+memcap: exit 0, peak 0.45 GB of 8.00 GB cap

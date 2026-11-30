@@ -1,0 +1,5 @@
+   two-sided: | true 87.95 - e^{tRe a^2}|D| 91.68 | = 3.729 <= ERR 43.67 : OK
+x=4500 y=0.374  log|H| cert = -3524.3517   lemma lower bound log = -3527.1255   OK   | |D(s'')| = 0.9910  LB = 0.5314  e^{tRe a^2}|D| = 91.68  true |int w xi|/|gamma(S0)| = 87.95  margin = 5.49  (build 20s)
+   two-sided: | true 90.37 - e^{tRe a^2}|D| 92.04 | = 1.672 <= ERR 24.97 : OK
+x=4500 y=0.490  log|H| cert = -3523.9140   lemma lower bound log = -3525.1126   OK   | |D(s'')| = 0.9948  LB = 0.5645  e^{tRe a^2}|D| = 92.04  true |int w xi|/|gamma(S0)| = 90.37  margin = 27.26  (build 20s)
+memcap: exit 0, peak 0.58 GB of 8.00 GB cap

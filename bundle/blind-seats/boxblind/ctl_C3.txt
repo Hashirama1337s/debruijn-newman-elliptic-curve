@@ -1,0 +1,22 @@
+C1 AFE L(1/2) = 0.25384186085591068434  LMFDB 0.25384186085591068434  err 0.0
+C3 cell 1 (sigma=-0.125) y=30 |V|=1.0000e+00 bound 1.2864e+00 | |V*-1|=5.0084e-16 bound 3.9300e-03
+C3 cell 1 (sigma=-0.125) y=300 |V|=9.9916e-01 bound 1.3647e+00 | |V*-1|=8.3729e-04 bound 7.8414e-02
+C3 cell 1 (sigma=-0.125) y=1000 |V|=7.2193e-01 bound 7.6500e-01 | |V*-1|=2.7807e-01 bound 3.7509e-01
+C3 cell 1 (sigma=-0.125) y=1320 |V|=4.9986e-01 bound 5.1970e-01 | |V*-1|=5.0014e-01 bound 5.3812e-01
+C3 cell 1 (sigma=-0.125) y=3000 |V|=4.0761e-02 bound 4.2107e-02 | |V*-1|=9.5924e-01 bound 1.0421e+00
+C3 cell 1 (sigma=-0.125) y=20000 |V|=4.0514e-09 bound 3.1975e-06 | |V*-1|=1.0000e+00 bound 1.0000e+00
+C3 cell 13 (sigma=0.475) y=30 |V|=1.0000e+00 bound 1.0303e+00 | |V*-1|=4.9987e-16 bound 3.0332e-02
+C3 cell 13 (sigma=0.475) y=300 |V|=9.9916e-01 bound 1.1914e+00 | |V*-1|=8.3729e-04 bound 1.9138e-01
+C3 cell 13 (sigma=0.475) y=1000 |V|=7.2193e-01 bound 7.6503e-01 | |V*-1|=2.7807e-01 bound 5.0142e-01
+C3 cell 13 (sigma=0.475) y=1320 |V|=4.9986e-01 bound 5.1971e-01 | |V*-1|=5.0014e-01 bound 6.2613e-01
+C3 cell 13 (sigma=0.475) y=3000 |V|=4.0761e-02 bound 4.2109e-02 | |V*-1|=9.5924e-01 bound 1.0421e+00
+C3 cell 13 (sigma=0.475) y=20000 |V|=4.0514e-09 bound 3.1976e-06 | |V*-1|=1.0000e+00 bound 1.0000e+00
+C3 cell 26 (sigma=1.125) y=30 |V|=1.0000e+00 bound 1.0039e+00 | |V*-1|=4.9754e-16 bound 2.8643e-01
+C3 cell 26 (sigma=1.125) y=300 |V|=9.9916e-01 bound 1.0784e+00 | |V*-1|=8.3729e-04 bound 5.7150e-01
+C3 cell 26 (sigma=1.125) y=1000 |V|=7.2193e-01 bound 7.6505e-01 | |V*-1|=2.7807e-01 bound 8.2012e-01
+C3 cell 26 (sigma=1.125) y=1320 |V|=4.9986e-01 bound 5.1973e-01 | |V*-1|=5.0014e-01 bound 8.9135e-01
+C3 cell 26 (sigma=1.125) y=3000 |V|=4.0761e-02 bound 4.2110e-02 | |V*-1|=9.5924e-01 bound 1.0421e+00
+C3 cell 26 (sigma=1.125) y=20000 |V|=4.0515e-09 bound 3.1978e-06 | |V*-1|=1.0000e+00 bound 1.0000e+00
+C3 max ratios 0.9960853938304309 0.9999967984239114
+DONE
+memcap: exit 0, peak 0.45 GB of 8.00 GB cap

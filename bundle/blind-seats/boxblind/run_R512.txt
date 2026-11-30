@@ -1,0 +1,5 @@
+setup 0.0s
+x=4000 Ktable 5.5s (833 entries) weights 67.0s nA=316794 blocks 3718/4662
+x=4000 j=0 y=[187/500,61/160] rel>=0.2232051493  (4.5s)  pieces {'ERR_M': '0.00695', 'E_A': '0.06582', 'MID_A': '0.04302', 'MID_M': '0.03251', 'rho_MID_B': '0.31231', 'rho_E_B': '0.31618'}
+DONE 77.0s
+memcap: exit 0, peak 0.47 GB of 8.00 GB cap

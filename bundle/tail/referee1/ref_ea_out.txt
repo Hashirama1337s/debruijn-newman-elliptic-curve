@@ -1,0 +1,5 @@
+E_A total (code) [7.132114 +/- 6.06e-7] ; exact terms 769..20000 [1.8797559 +/- 4.94e-8] ; tail [5.252358 +/- 4.56e-7]
+B_upper(1.2-) [5.268823318 +/- 2.53e-10]  partial(1.2-, 20000) [3.702510349 +/- 3.07e-10]  rest [1.566312970 +/- 4.42e-10]
+float sum_{20000<n<=2e6} |lambda_n| n^-1.2 = 0.217148
+float exact tail 20000<n<=2e6 = 0.505467 ; code tail = [5.25236 +/- 2.46e-6]
+memcap: exit 0, peak 0.52 GB of 8.00 GB cap

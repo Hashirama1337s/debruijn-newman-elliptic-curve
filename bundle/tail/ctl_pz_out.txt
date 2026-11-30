@@ -1,0 +1,4 @@
+Lemma 3.2 mu=0.50000000000000000000000000000000000000 max log(ratio) over t in [0, 1e4] = -1.8982e-08 at t = 1.003e+04  OK (< 0)
+Lemma 3.2 mu=1.5000000000000000000000000000000000000 max log(ratio) over t in [0, 1e4] = -3.4974e-08 at t = 1.003e+04  OK (< 0)
+|chi(-eps+it)| / |Q(2-eps+it)|^(1/2+eps)       max log(ratio) over t in [0, 1e4] = -5.3956e-08 at t = 1.003e+04  OK (< 0)
+memcap: exit 0, peak 0.44 GB of 8.00 GB cap

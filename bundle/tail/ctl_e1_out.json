@@ -1,0 +1,24 @@
+{
+ "instrument_sha256": {
+  "tail_ec.py": "7885c596201bdff75b4672a5a59f1ad930f9a892886ac21049201d4d1dcae09c",
+  "sweep_e1.py": "ed5c227b34c163eed718c0cfc88374ccdaaa9b5e44d219a815ff19241dfe74d7",
+  "ctl_e1.py": "e99b1f24f04afeb2407ccb11ce9a248db224e11a2654906dff9cbfde5adb192e"
+ },
+ "C6e_honest_no_raise": true,
+ "C6e_wrong_box_raises": true,
+ "resume_tested": true,
+ "Nw2": {
+  "x5000": {
+   "honest": 0.16709317825734615,
+   "wrong2": null,
+   "pass": true
+  },
+  "x10000": {
+   "honest": 0.5381994862109423,
+   "wrong2": null,
+   "pass": true
+  }
+ },
+ "Nw2_pass": true,
+ "all_controls_pass": true
+}

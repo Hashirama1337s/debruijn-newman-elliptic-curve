@@ -1,0 +1,6 @@
+SHA256 cert_core_ec.py=6657436467dab218fe9464a6b198590fe47d887b6b9175aad7b458b28a6e901d cert_wind_ec.py=022cb66540f04da943f06c3174c9a8eead9ee5f166093c4c366768f71c518c06
+BUILD xb=25 nodes=353 secs=1.1
+sub-segment 1/1 done, end (5.0, 0.374), points 4, time 1s
+DONE ct_left argsum 0.04474983292144072 +- 3.245937894419542e-19 points 4
+memcap: exit 0, peak 0.02 GB of 2.00 GB cap
+exit 0

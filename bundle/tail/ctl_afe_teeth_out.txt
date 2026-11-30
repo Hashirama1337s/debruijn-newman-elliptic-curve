@@ -1,0 +1,51 @@
+ctl_afe.py  weight A = 3  dual weight G(w) [WRONG, teeth]
+C1a T=100 s=1.5+iT: series 0.6107631162+0.0825012014i ; AFE(X=.5,1,2) max |diff| = 5.46e+06  (series tail < 2e-3)
+C1a T=2000 s=1.5+iT: series 1.3249515355-0.7130598313i ; AFE(X=.5,1,2) max |diff| = 1.51e+05  (series tail < 2e-3)
+C1b s=0.3+100i: L(s) = 207039819.91440043-108189322.93292765i ; relative spread over X = 2.43e+00
+C1b s=-0.2+100i: L(s) = 1736208248.62451935-668475657.86235666i ; relative spread over X = 2.94e+00
+C1b s=0.3+2000i: L(s) = -6559406937.56432724+2287789790.84839535i ; relative spread over X = 4.75e+00
+C2 T=2000 sigma=-0.200 y/qT=0.01: |V|=1 bound 1.296 | |V*|=1080 bound 1.001  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=0.1: |V|=1 bound 1.527 | |V*|=1647 bound 1.016  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=9.043e+07 bound 1.039  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=1: |V|=0.5 bound 0.5147 | |V*|=2.68e+08 bound 0.5148  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=2: |V|=0.07073 bound 0.07143 | |V*|=8.651e+07 bound 0.07144  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=10: |V|=5.185e-07 bound 5.625e-07 | |V*|=1297 bound 5.626e-07  <-- VIOLATION
+C2 T=2000 sigma=-0.200 y/qT=100: |V|=7.649e-23 bound 1.208e-21 | |V*|=0.1157 bound 1.209e-21  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=0.01: |V|=1 bound 1.033 | |V*|=1087 bound 1.006  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=0.1: |V|=1 bound 1.149 | |V*|=1653 bound 1.057  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=9.075e+07 bound 1.039  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=1: |V|=0.5 bound 0.5147 | |V*|=2.689e+08 bound 0.5148  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=2: |V|=0.07073 bound 0.07143 | |V*|=8.682e+07 bound 0.07143  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=10: |V|=5.185e-07 bound 5.625e-07 | |V*|=1302 bound 5.625e-07  <-- VIOLATION
+C2 T=2000 sigma=+0.313 y/qT=100: |V|=7.649e-23 bound 1.208e-21 | |V*|=0.1165 bound 1.208e-21  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=0.01: |V|=1 bound 1.001 | |V*|=1099 bound 1.296  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=0.1: |V|=1 bound 1.016 | |V*|=1665 bound 1.527  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=9.131e+07 bound 1.039  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=1: |V|=0.5 bound 0.5148 | |V*|=2.706e+08 bound 0.5147  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=2: |V|=0.07073 bound 0.07144 | |V*|=8.736e+07 bound 0.07143  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=10: |V|=5.185e-07 bound 5.626e-07 | |V*|=1310 bound 5.625e-07  <-- VIOLATION
+C2 T=2000 sigma=+1.200 y/qT=100: |V|=7.65e-23 bound 1.209e-21 | |V*|=0.1178 bound 1.208e-21  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=0.01: |V|=1 bound 1.296 | |V*|=1095 bound 1.001  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=0.1: |V|=1 bound 1.526 | |V*|=1589 bound 1.016  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=8.974e+07 bound 1.039  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=1: |V|=0.5 bound 0.5147 | |V*|=2.692e+08 bound 0.5147  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=2: |V|=0.07073 bound 0.07142 | |V*|=8.8e+07 bound 0.07142  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=10: |V|=5.184e-07 bound 5.621e-07 | |V*|=1358 bound 5.622e-07  <-- VIOLATION
+C2 T=4500 sigma=-0.200 y/qT=100: |V|=7.646e-23 bound 1.206e-21 | |V*|=0.1177 bound 1.206e-21  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=0.01: |V|=1 bound 1.033 | |V*|=1098 bound 1.006  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=0.1: |V|=1 bound 1.149 | |V*|=1592 bound 1.057  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=8.989e+07 bound 1.039  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=1: |V|=0.5 bound 0.5147 | |V*|=2.697e+08 bound 0.5147  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=2: |V|=0.07073 bound 0.07142 | |V*|=8.814e+07 bound 0.07142  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=10: |V|=5.184e-07 bound 5.622e-07 | |V*|=1360 bound 5.622e-07  <-- VIOLATION
+C2 T=4500 sigma=+0.313 y/qT=100: |V|=7.646e-23 bound 1.206e-21 | |V*|=0.118 bound 1.206e-21  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=0.01: |V|=1 bound 1.001 | |V*|=1104 bound 1.296  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=0.1: |V|=1 bound 1.016 | |V*|=1597 bound 1.526  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=0.5: |V|=0.9293 bound 1.039 | |V*|=9.013e+07 bound 1.039  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=1: |V|=0.5 bound 0.5147 | |V*|=2.704e+08 bound 0.5147  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=2: |V|=0.07073 bound 0.07142 | |V*|=8.838e+07 bound 0.07142  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=10: |V|=5.184e-07 bound 5.622e-07 | |V*|=1364 bound 5.621e-07  <-- VIOLATION
+C2 T=4500 sigma=+1.200 y/qT=100: |V|=7.646e-23 bound 1.206e-21 | |V*|=0.1186 bound 1.206e-21  <-- VIOLATION
+C2 worst ratio |V|/bound = 98353828608022904832.0000
+SOME FAIL  (60s)
+memcap: exit 0, peak 0.56 GB of 8.00 GB cap

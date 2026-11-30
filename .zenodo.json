@@ -1,0 +1,48 @@
+{
+  "title": "A heat dial for zeros: a proven de Bruijn-Newman bound below 1/2 for the L-function of the elliptic curve 11a",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0",
+  "description": "<p><b>In plain words.</b> Number theorists study L-functions, functions built from whole numbers; the famous questions are about where such a function equals zero. Every L-function carries a 'heat dial'. Turning it up smooths the function and pushes its zeros onto one line. The smallest setting at which every zero already sits on the line is called the de Bruijn-Newman constant, and classical theory gives at most 1/2 for free. We proved that a setting of 0.449938 is enough for the L-function of the elliptic curve of conductor 11 (curve 11a1, newform 11.2.a.a). As far as our dated search went, it is the first explicit bound below 1/2 for any modular form of weight 2 or more. It bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis. The proof was checked by independent AI reviewers, not yet by a human expert.</p>\n<p><b>For specialists.</b> Unconditionally, Lambda &lt;= 19/50 + (374/1000)^2/2 = 0.449938 (z-scale s = (1+iz)/2; divide by 4 for the scale of Andrade-Chang-Miller) for the completed L-function of f = eta(z)^2 eta(11z)^2. Ingredients: de Bruijn's strip theorem in Dobner's form; a certified (ball-arithmetic) winding-number walk showing H_{19/50} has no zeros in [0,5000] x [0.374, 0.5]; and a written far-region lemma (an Euler mollifier, a smoothed approximate functional equation with an explicit uniform weight bound, and a gluing step) checked in 694 interval boxes to x = 10^12, with an asymptotic step beyond. Six sealed tests, all HOLD: the cut-off choice, the far region, the near region, a high-x control (winding 5 = PARI's count), a blind cross-check of the evaluator, and a blind re-implementation of the far-region test. Finite arithmetic steps are Lean-checked. Novelty is a dated search floor, not a clearance. Code, sealed predictions, certificates, referee reports and a clean-room record are included. Text CC BY 4.0; code MIT.</p>\n<p><b>Links.</b> Repository, with a plain-language guide: <a href=\"https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve\">github.com/Hashirama1337s/debruijn-newman-elliptic-curve</a>. Our earlier weight-1 record: <a href=\"https://doi.org/10.5281/zenodo.24318337\">doi:10.5281/zenodo.24318337</a>. All projects: <a href=\"https://github.com/Hashirama1337s\">the Moki &amp; Julio lab map</a>.</p>\n<p><b>Open doors.</b> None of these bears on BSD or the Riemann hypothesis. Ramanujan's Delta by the cheaper Polymath barrier route (count the zeros on the line and certify a thin wall, instead of walking a whole rectangle); a whole family of curves; a far-region lemma for any weight and level that depends only on the weight, the level and Deligne's bound (derived by a blind seat, floating-point only so far); a shorter walk starting the far region at x = 4000; and curves with root number -1, where the method needs a new first step.</p>\n<p><i>Prepared with AI assistance; what was checked, and by what, is stated above.</i></p>",
+  "creators": [
+    {
+      "name": "Moki & Julio"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "de Bruijn-Newman constant",
+    "heat flow",
+    "L-functions",
+    "elliptic curves",
+    "modular forms",
+    "conductor 11",
+    "interval arithmetic",
+    "computer-assisted proof",
+    "number theory",
+    "zeros of L-functions"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24318337",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2005.05142",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2610.27343",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1904.12438",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

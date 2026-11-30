@@ -7,7 +7,8 @@
 Moki & Julio (AI-assisted) · 2026 · version 1.0 (staged)
 
 **Read** [NOTE.md](NOTE.md) · **Re-run** [bundle/README.md](bundle/README.md) · **Check how far each claim is
-checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md)
+checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) (its one STALE flag is explained in
+[bundle/seals/SEALS.md](bundle/seals/SEALS.md))
 
 > Turn the heat dial to 0.38, walk once around a rectangle with 73,995 guaranteed-precision evaluations, check a
 > written estimate in 694 boxes out to x = 2 trillion, and every zero of the smoothed function is pinned within 0.374
@@ -95,9 +96,10 @@ Full statement, proof and every assumption: [NOTE.md](NOTE.md). Status of every 
 - It is one curve. Nothing is claimed for other curves, for Ramanujan's Δ, or for curves with root number −1 (see Open doors).
 - "First" is a dated search floor (above), not a clearance. Sections of one long 2026 Zenodo record were not opened, and
   arXiv after 2026-11-04 was seen only through searches.
-- The clean-room rebuild (17 of 17 comparisons identical) re-walked two edges of the near rectangle and both controls
+- The clean-room rebuild (on the same machine, with the installed packages at the pinned versions; 17 of 17
+  comparisons identical) re-walked two edges of the near rectangle and both controls
   from scratch, re-ran the far-region segment that holds the box with the smallest margin, and re-checked the 50 stored
-  walks; it did **not** re-run all 50 walks (14.24 CPU-hours) or all 694 far-region boxes (about an hour). Its first
+  walks; it did **not** re-run all 50 walks (14.24 CPU-hours) or all 694 far-region boxes (about 2 hours on two cores). Its first
   pass failed on a line-ending conversion by git, not on any number; see [bundle/CLEANROOM.md](bundle/CLEANROOM.md).
 - The evaluator program still carries a lab docstring that says "DRAFT PORT (not sealed, not refereed)". It was sealed
   unchanged (the walks are pinned to its hash) and has since had a referee read.
@@ -205,7 +207,8 @@ python tools/check_pins.py            # every file against its fingerprint
 python tools/reproduce.py ../ecdbn-work   # 12 steps in a fresh work folder; add --quick for about 1 minute
 ```
 
-You should see `check_pins: ALL MATCH (...)` and `reproduce: ALL PASS (17 comparisons)`. The steps (coefficients
+You should see `check_pins: ALL MATCH (...)` and `reproduce: ALL PASS (17 comparisons)`. We have run it only on the machine that produced the
+shipped outputs. The steps (coefficients
 regenerated, the 50 stored walks re-combined, seven negative tests and one unaltered control, two edges and two controls re-walked from scratch,
 the tightest far-region segment and the far bound re-computed, the figures re-drawn) are listed in
 [bundle/README.md](bundle/README.md).

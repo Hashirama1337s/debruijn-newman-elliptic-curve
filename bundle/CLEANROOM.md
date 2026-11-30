@@ -18,7 +18,7 @@ the mathematics was involved. We added a `.gitattributes` file (`* -text`) so th
 byte, re-cloned, and ran the pass below from scratch.
 
 **Not re-run:** the other 48 walks of the near region (14.24 CPU-hours) and the other 685 boxes of the far region (about
-an hour on two cores); they are shipped as stored outputs, which steps S2 and S10 re-check. Also not re-run: the PARI/GP
+2 hours on two cores; their box times sum to 3.45 hours); they are shipped as stored outputs, which steps S2 and S10 re-check. Also not re-run: the PARI/GP
 predictions of the controls, the blind seats' programs and the Lean files.
 
 ## Set-up
@@ -27,10 +27,11 @@ predictions of the controls, the blind seats' programs and the Lean files.
 - Python 3.11.9 with gmpy2 2.3.1 (MPFR 4.2.2, MPC 1.4.0), mpmath 1.3.0, python-flint 0.9.0, numpy 2.4.4 and matplotlib
   3.11.0. These were the machine's installed packages at exactly the versions of `bundle/README.md`; they were not freshly
   installed from PyPI for this rebuild. One process at a time, single-threaded, under the lab's 8 GB memory cap.
-- Commit 1716d1d differs from the release text only in the front-page documents (README, NOTE, STATUS and this page),
-  edited after the referee round; no program, result file or figure changed after it.
+- Commit 1716d1d differs from the release commit only in documents (README, NOTE, CITATION.cff, bundle/README.md,
+  bundle/STATUS.md, bundle/seals/SEALS.md, this page and MANIFEST.sha256), edited after the referee round; no program,
+  result file or figure changed after it.
 
-## Results (literal output of `tools/reproduce.py`)
+## Results (literal output of `tools/check_pins.py`, then of `tools/reproduce.py`)
 `check_pins: ALL MATCH (636 pins, 1 of them REDACTED and verifiable against the lab ledger only; 42 patched files)`
 
 | step | compared with (shipped) | result | sha256 produced | sha256 shipped | seconds |

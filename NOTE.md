@@ -240,7 +240,7 @@ What this note leaves open. None of it bears on BSD or the Riemann hypothesis.
   less, about a third (36%) less walking.
 - **Root number −1 (odd analytic rank).** For root number −1 (for example the rank-1 curve 37a1, y² + y = x³ − x) ξ is odd and
   vanishes at the centre; Dobner's S♯ asks for ξ(s) = ξ(1 − s) and Andrade–Chang–Miller treat the even case. *Status:*
-  UNTESTED observation from this work (not attempted). *Start here:* Steps 0–1 above. *Ceiling:* a definition and a
+  UNTESTED observation from this work (not attempted). *Start here:* Steps 0–1 above. *Ceiling:* a definition and an
   explicit bound below 1/2 for an L-function with a forced central zero.
 
 ## References (opened unless marked)

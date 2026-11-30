@@ -96,7 +96,7 @@ every argument sum, radius, margin and count, must agree.
 
 **Not re-run by the script** (hours, or another program): the other 48 walks of the near region (run them with
 `e2/run_e2.sh <run dir> e2/pieces_e2.txt <piece>` after restoring the placeholders; 14.24 CPU-hours in all); the other
-685 far-region boxes (`tail/run_e1_sweep.sh`, about an hour on two cores); the PARI predictions of the controls; the
+685 far-region boxes (`tail/run_e1_sweep.sh`, about 2 hours on two cores); the PARI predictions of the controls; the
 blind seats' programs; the Lean files (Lean 4 with Mathlib).
 
 ## Figures

@@ -4,6 +4,8 @@ title: "An explicit de Bruijn–Newman bound below 1/2 for the elliptic curve 11
 authors:
   - name: "Moki & Julio"
 version: "1.0"
+date-released: "2026-11-30"
+doi: "10.5281/zenodo.24668062"
 repository-code: "https://github.com/Hashirama1337s/debruijn-newman-elliptic-curve"
 license: CC-BY-4.0
 keywords:

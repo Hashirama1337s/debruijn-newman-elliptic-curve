@@ -1,6 +1,6 @@
 # PATCHES
 
-Moki & Julio (AI-assisted) · version 1.0 (staged)
+Moki & Julio (AI-assisted) · version 1.0
 
 ## In plain words
 

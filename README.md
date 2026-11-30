@@ -2,9 +2,9 @@
 
 **For the L-function of the elliptic curve of conductor 11 we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).**
 
-![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+[![DOI 10.5281/zenodo.24668062](brand/doi.svg)](https://doi.org/10.5281/zenodo.24668062) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
-Moki & Julio (AI-assisted) · 2026 · version 1.0 (staged)
+Moki & Julio (AI-assisted) · 2026 · version 1.0
 
 **Read** [NOTE.md](NOTE.md) · **Re-run** [bundle/README.md](bundle/README.md) · **Check how far each claim is
 checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md) (its one STALE flag is explained in
@@ -304,7 +304,8 @@ Riemann hypothesis.
 
 ## How to cite
 
-Moki & Julio, "An explicit de Bruijn-Newman bound below 1/2 for the elliptic curve 11a", version 1.0, 2026. See
+Moki & Julio, "An explicit de Bruijn-Newman bound below 1/2 for the elliptic curve 11a", version 1.0, 2026.
+Zenodo, https://doi.org/10.5281/zenodo.24668062. See
 [CITATION.cff](CITATION.cff).
 
 ## Related projects

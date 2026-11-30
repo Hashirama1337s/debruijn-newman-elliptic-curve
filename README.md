@@ -17,36 +17,35 @@ checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECA
 ## In plain words
 
 **The big question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous
-questions are about their **zeros**. Each L-function has a **heat dial** t: turning it up smooths the function and herds
-its zeros onto one line. The smallest setting that gets every zero onto the line is the **de Bruijn-Newman constant** Λ.
-How small is it for the **elliptic curve** called 11a1?
+questions are about the places where they equal zero, their **zeros**. Each one has a **heat dial**: turning it up
+smooths the function and herds the zeros onto one line. How far must the dial turn before every zero is on the line?
+That setting is called Λ, the de Bruijn-Newman constant. We bound it from above for the L-function of the curve
+y² + y = x³ − x² − 10x − 20, an **elliptic curve** known as 11a1.
 
 **The picture.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the
-stragglers can take: if the farthest might be Δ away, all are in after a turn of Δ²/2. Starting from the far fence,
-Δ = 1, that gives 1/2, the classical bound. We don't wait out the worst case; we look. At t = 0.38 the rule says no
-zero is farther out than 0.4899, and we prove that the band between 0.374 and 0.4899 is empty. The farthest straggler
-can now be only 0.374 away, so the clock needs just 0.374²/2 more: 0.38 + 0.069938 = 0.449938. **Where the picture
-breaks.** The children are zeros in the complex plane, and the rule is a proven worst case, not the path any zero takes.
+stragglers can take: the farther out the farthest one might be, the longer the wait. Started from the far fence, it
+promises everyone is in by 1/2, the classical answer. Instead of waiting, we look: partway through, a computer walks
+around the outer band of the playground watching one arrow, the function's value, which would spin a full turn for each
+zero inside. It never does, and a written estimate covers the endless far end. With the farthest child now closer, the
+countdown restarts shorter. **Where the picture breaks.** The children are zeros on a flat map of numbers, and the rule
+is a proven worst case, not the path any zero takes.
 
-**The surprise.** The gap is stubborn. Dobner (2020) proved that Λ is never below 0, and classical theory gives 1/2 for
-free. Polymath15 (2019) built the machinery for the Riemann zeta function (Λ ≤ 0.22 there) that our method stands on.
+**The surprise.** One look at one empty band lowers the whole answer. The rule's modern form, and the proof that Λ is
+never below 0, are Dobner's; the machinery comes from Polymath15, an open online collaboration that built it for the
+Riemann zeta function.
 
-**What was missing.** As far as our dated search found, nobody had proved an explicit bound below 1/2 for any elliptic
-curve: only for "degree 1" L-functions (zeta and, since October 2026, real Dirichlet characters, by Freire and
-co-authors) and, in our own earlier record, for two weight-1 modular forms.
+**What was missing.** As far as our dated search found, nobody had proved an explicit value below 1/2 for any elliptic
+curve.
 
-**Where we are.** We prove **Λ ≤ 0.449938** for this curve (0.1124845 in the 4-times-smaller scale of Andrade, Chang and
-Miller): the first explicit bound below 1/2 for any elliptic curve as far as our dated search went, which is a search
-floor, not a clearance. To check the near part of the band (out to 5000 along the line), a computer walks around its edge watching the function's
-value, which would swing once all the way round for each zero inside; it never does. Further out, a written estimate
-checked in 694 boxes to 2 trillion, then a bound, keeps zeros out. All six sealed tests held, and when shown real
-zeros on purpose the walker counted them. Limits: the gain is modest, much weaker than the degree-1 bounds; it is one
-curve; it is AI-reviewed only, not yet by a human expert; process slips are disclosed in the Scorecard, and the one in
-the near-region walk (6 walks at once) enters no certified number. It bears on neither the Birch and Swinnerton-Dyer
-conjecture nor the Riemann hypothesis.
+**Where we are.** We prove **Λ ≤ 0.449938** for this curve, a modest gain over 1/2. AI-reviewed, not yet by a human
+expert; "first" is as far as our dated search found; full limits below. It bears on neither the Birch and
+Swinnerton-Dyer conjecture nor the Riemann hypothesis, two famous open problems about this same function.
 
-**Why it matters.** One look at a band shortens the wait: a finite computation closes an endless region, and the
-machinery built for zeta now reaches an elliptic curve.
+**Why it matters.** A finite computation plus a written estimate closes an endless region, and machinery built for zeta
+now reaches an elliptic curve.
+
+**If you want to build on this.** Re-run the quick check in about a minute: `python tools/reproduce.py ../ecdbn-work --quick`
+(setup in "Reproduce and reuse").
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 from 0.4899 to 0.374, it reaches the line at 0.449938](figures/heat-dial-ceiling.svg)
 
@@ -59,7 +58,7 @@ machinery built for zeta now reaches an elliptic curve.
 - **Theorem.** Let f = η(z)²η(11z)² (LMFDB 11.2.a.a, the newform of the curve 11a1), with completed L-function
   ξ(s) = (√11/2π)^s Γ(s + 1/2) L(s), and H_t(z) = ∫ e^{tu²} Φ(u) e^{izu} du with H_0(z) a positive multiple of
   ξ((1 + iz)/2) (Dobner's normalisation). For every t ≥ 19/50 + (374/1000)²/2 = 0.449938 all zeros of H_t are real.
-  Hence **0 ≤ Λ(11.2.a.a) ≤ 0.449938** (z-scale; 0.1124845 in the scale of Andrade-Chang-Miller).
+  Hence **0 ≤ Λ(11.2.a.a) ≤ 0.449938** (z-scale; 0.1124845 in the scale of Andrade-Chang-Miller, where every Λ is 4 times smaller and the classical bound is 1/8). The curve's two isogenous companions share this L-function.
 - **Unconditional.** No GRH, no BSD. Inputs: de Bruijn's strip theorem (in Dobner's form), Deligne's bound, the eta
   transformation law, and a computer proof under pre-registered (sealed) pass/fail rules.
 
@@ -91,6 +90,7 @@ Full statement, proof and every assumption: [NOTE.md](NOTE.md). Status of every 
 ## What we do not claim
 
 - **No human expert has checked any of it.** All reviewers are AI reviewers.
+- A large gain. The improvement over 1/2 is modest, and much weaker than the degree-1 bounds (see Fairness and credit).
 - Nothing here bears on the Birch and Swinnerton-Dyer conjecture or on the Riemann hypothesis (ordinary or generalised).
   We do not prove that the zeros of this L-function lie on the line; we prove that a heat setting of 0.449938 puts them
   there.
@@ -129,9 +129,11 @@ flowchart LR
 
 The band 0.374 ≤ y ≤ 0.49 (y is the distance from the line) is split at x = 5000.
 
-- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The fence walk from "In plain words": walk around the rectangle
+- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The edge walk described in "In plain words": walk around the rectangle
   [0, 5000] × [0.374, 0.5] and count how often the function's value turns around zero. The count is 0, so there is no
-  zero inside. The walk used 50 pieces, 402 sub-segments and 73,995 evaluations in ball arithmetic (14.24 CPU-hours);
+  zero inside. The function has no poles, so full turns count exactly its zeros inside; every value carries a guaranteed
+  error bar, and each step is certified short enough that the value cannot swing by half a turn or more between two
+  points, so no turn is missed. The walk used 50 pieces, 402 sub-segments and 73,995 evaluations in ball arithmetic (14.24 CPU-hours);
   the total turning is 1.506·10⁻⁵³ ± 6.34·10⁻⁷ radians, far from a full turn (2π). A separate checker re-derived each
   piece's steps from its pre-registered path, checked every saved checkpoint and log, and checked that the four edges
   are covered exactly once; it fails, as it must, when a piece is removed, duplicated, altered or detoured.

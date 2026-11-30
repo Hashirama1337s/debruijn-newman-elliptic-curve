@@ -23,7 +23,9 @@ Times are those of the lab log (local time of the working machine).
 
 ## Disclosures attached to the seals (as recorded in the ledger)
 - E4: the walker's resume path was not exercised (no resume was used); the blind seat's file layout was seen before the
-  comparison (its values were not).
+  comparison (its values were not). The scorecard also flags `wind_low.json` as STALE against `blind_adapter.py`: that
+  adapter was written and pinned after the windings, under the sealed adapter rule, and does not touch them (lab log
+  12:12), so the warning is spurious.
 - E1: three items (Step 10 numbers, truth control, controls) were computed before the seal and disclosed in the bar; one
   sanity null is descriptive only.
 - E0: confirmation only (the values were disclosed before sealing); the rate was measured under concurrent load.

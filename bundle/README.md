@@ -10,8 +10,8 @@ has been checked by a human expert; the proofs were read by AI referees only. `S
 far it has been checked.
 
 The heaviest computation (the 50 certified walks of the near region, 14.24 CPU-hours) is shipped as its stored walk
-outputs. The checker that combines them, its eight negative tests, two of the walks re-run from scratch, both positive
-controls, the far-region segment with the smallest margin and the far bound take about 10 minutes and are re-run by
+outputs. The checker that combines them, its seven negative tests and one unaltered control, two of the walks re-run from scratch, both positive
+controls, the far-region segment with the smallest margin and the far bound take about 5 minutes and are re-run by
 `tools/reproduce.py` (one level up).
 
 Files that explain how the bundle was made:
@@ -83,15 +83,15 @@ every argument sum, radius, margin and count, must agree.
 |---|---|---|---|
 | S1 | `probe/ap_big.py`: the coefficient array a_n, n ≤ 2·10⁶ | file sha256 quoted in `THEOREM-EC.md` | seconds |
 | S2 | `e2/cert_combine_e2a.py` on the 50 stored walks (structure, chains, logs, two-point paths, form, coverage, winding) | `e2/run/combine_a.json` | 1 s |
-| S3 | `e2/negtests_e2a.py`: N0 (control) and N1-N7, each must fail on the check it targets | `e2/negtest_a.json` | seconds |
+| S3 | `e2/negtests_e2a.py`: N0 (unaltered copy, must hold) and N1-N7 (each must fail on the check it targets) | `e2/negtest_a.json` | seconds |
 | S4 | `e2/verdict_e2a.py` | `e2/verdict_e2a.json` | 1 s |
 | S5 | the walk up the right edge x = 5000, from scratch | `e2/run/e2_right.json`, `.ckpt.jsonl` | about 20 s |
 | S6 | the walk down the left edge x = 0, from scratch | `e2/run/e2_left.json`, `.ckpt.jsonl` | 1 s |
 | S7 | low positive control: winding 1 around [5, 15] × [−1/5, 1/5] | `e2/low/wind_low_e2.json` | 2 s |
 | S8 | `tail/step10_ec.py`: the numbers of the bound beyond x = 2·10¹² | `tail/step10_ec_out.json` | seconds |
-| S9 | `tail/sweep_e1.py 3125 3750`: segment 3 of the far-region sweep, 9 boxes including the one with the smallest margin | `tail/e1/seg_03.jsonl` | about 3 minutes |
+| S9 | `tail/sweep_e1.py 3125 3750`: segment 3 of the far-region sweep, 9 boxes including the one with the smallest margin | `tail/e1/seg_03.jsonl` | about 1.5 minutes |
 | S10 | `tail/verdict_e1.py`: the sealed scorer of all 694 boxes, Step 10 and the controls | `tail/e1/verdict_e1.json` | 1 s |
-| S11 | high-x positive control: winding 5 around [4996, 5000] × [−1/2, 1/2], the refusal walk, the sealed scorer | `e3/wind_high_e3.json`, `e3/score_e3.json` | about 3 minutes |
+| S11 | high-x positive control: winding 5 around [4996, 5000] × [−1/2, 1/2], the refusal walk, the sealed scorer | `e3/wind_high_e3.json`, `e3/score_e3.json` | about 1.5 minutes |
 | S12 | `figures/make_figures.py` | `figures/*.svg`, byte for byte | seconds |
 
 **Not re-run by the script** (hours, or another program): the other 48 walks of the near region (run them with

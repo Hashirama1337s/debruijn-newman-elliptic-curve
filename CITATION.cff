@@ -27,7 +27,7 @@ abstract: >-
   0.374 <= Im z <= sqrt(6)/5: a certified winding number on [0, 5000] x [0.374, 0.5] (50 walks, 73,995 ball
   evaluations) and an explicit right-tail lemma checked in interval arithmetic in 694 boxes up to x = 2e12, with a
   monotone bound beyond. Every computation was pre-registered (sealed) and settled HOLD. Reviewed by AI referee seats
-  only, not by a human expert. At a dated search floor (arXiv through 2026-11-04, Zenodo through 2026-11-29) it is the
+  only, not by a human expert. At a dated search floor (arXiv API through 2026-11-04; Zenodo through the morning of 2026-11-29) it is the
   first explicit bound below 1/2 for a newform of weight 2 or more. It bears on neither the Birch and Swinnerton-Dyer
   conjecture nor the Riemann hypothesis.
 references:

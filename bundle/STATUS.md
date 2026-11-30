@@ -37,10 +37,10 @@ Andrade–Chang–Miller every Λ is 4 times smaller.
 | Step 5 | de Bruijn applied at t = 19/50 with Δ = 374/1000 | PROVED-CITED; the identity 19/50 + (374/1000)²/2 = 449938/10⁶ PROVED in Lean | Dobner Theorem 3 and proof of Theorem 1 (p. 11) | `THEOREM-EC.md` |
 | coefficients | a_n of η(z)²η(11z)² for n ≤ 2·10⁶ agree with PARI's `ellan` | NUMERICAL (exact integers) | the array is re-created bit for bit by `probe/ap_big.py` | `probe/` |
 | high-x control | winding 5 around [4996, 5000] × [−1/2, 1/2] = 5 PARI sign changes; refusal through a zero | CERTIFIED (walk) / NUMERICAL (PARI) | sealed BAR-E3-HIGHX, HOLD; two PARI faults before the seal disclosed | `e3/` |
-| evaluator cross-check | lab balls overlap the blind replicator's Arb balls at 10 points (worst relative gap 4.0·10⁻³⁴); windings 1 and 4 equal the blind counts | CERTIFIED | sealed BAR-E4-XCHECK, HOLD | `xcheck/`, `blind-seats/replicator/` |
-| box-test cross-check | blind re-implementation certifies every reported box with x ≥ 5000; shared pieces within 5% | NUMERICAL (certified on both sides) | sealed BAR-E5-BOXBLIND + amendment, HOLD; the blind seat saw the printed margins (disclosed) | `e5/`, `blind-seats/boxblind/` |
+| evaluator cross-check | lab balls overlap the blind replicator's Arb balls at 10 points (worst relative gap below 4.1·10⁻³⁴); windings 1 and 4 equal the blind counts | CERTIFIED | sealed BAR-E4-XCHECK, HOLD | `xcheck/`, `blind-seats/replicator/` |
+| box-test cross-check | blind re-implementation certifies every reported box with x ≥ 5000; shared pieces within the sealed tolerance (5%, or 0.005 of the main term; largest relative gap 21%, on the smallest piece) | NUMERICAL (certified on both sides) | sealed BAR-E5-BOXBLIND + amendment, HOLD; the blind seat saw the printed margins (disclosed) | `e5/`, `blind-seats/boxblind/` |
 | far-region start | X_T = 5000 confirmed by the margin rule; walker rate 8.08 points per unit | NUMERICAL | sealed BAR-E0-PROBE, HOLD (confirmation only; values disclosed before sealing) | `e0/` |
-| novelty | first explicit Λ < 1/2 for a newform of weight ≥ 2 | at our search floor only (arXiv API through 2026-11-04; Zenodo through 2026-11-29); not a clearance | - | note §5 |
+| novelty | first explicit Λ < 1/2 for a newform of weight ≥ 2 | at our search floor only (arXiv API through 2026-11-04; Zenodo through the morning of 2026-11-29); not a clearance | - | note §5 |
 | general far-region lemma (any weight and level) | thresholds x ≈ 124,000 (11a), 410,000 (Δ) | UNTESTED for use (floating-point only, two citations from memory) | written by the blind twin; not used in the proof | `blind-seats/twin/` |
 | barrier route | a cheaper route to the same theorem and to Δ | UNTESTED (design only) | - | `barrier/DESIGN.md` |
 

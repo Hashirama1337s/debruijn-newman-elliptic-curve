@@ -117,8 +117,8 @@ and O(e^{−|u|^b}) with b > 2, if all zeros of G lie in |Im z| ≤ Δ then all 
   checkpoint chain against them, ties the last checkpoint to the walk's result, checks every log's hash header and that
   every piece path has exactly two points, records the evaluator form, then checks exact coverage of the four edges. It
   checks structure and consistency, not the step arithmetic of the walks, which rests on the certified walker. Negative
-  tests N0–N7 (a removed piece, a missing walk, a duplicated piece, a broken checkpoint, an altered result, a wrong t, a
-  detour path) each fail on the check they target.
+  tests N1–N7 (a removed piece, a missing walk, a duplicated piece, a broken checkpoint, an altered result, a wrong t, a
+  detour path) each fail on the check they target, and the unaltered copy N0 holds.
 - *Disclosed:* the 50 walks ran 6 at a time. The lab's own rule caps concurrent jobs at two; the ruling to run 6 was made
   before the launch but recorded in the lab log only afterwards. The worker count enters no certified quantity.
 
@@ -139,18 +139,20 @@ t ≥ 19/50 + (374/1000)²/2 = 0.449938. The lower bound Λ ≥ 0 is Dobner's Th
 ## 3. Controls (independent of the certificate)
 
 - **High-x control** (sealed BAR-E3-HIGHX, HOLD). At the far end of the walked region the certified winding of
-  H_{19/50} around [4996, 5000] × [−1/2, 1/2] is 5 (argument sum 10π ± 5.4·10⁻²⁷, 85 points), equal to the 5 real sign
+  H_{19/50} around [4996, 5000] × [−1/2, 1/2] is 5 (argument sum 10π ± 5.5·10⁻²⁷, 85 points), equal to the 5 real sign
   changes found by PARI/GP (a Gaussian average of `lfunlambda`, sealed before the walk); a walk along the real axis
   through the bracket (4996.2, 4996.3) is refused ("cannot certify step"); PARI and the lab evaluator agree at
   5000 + i/2 to 2.0·10⁻¹⁸. Disclosed: two PARI instrument faults before the seal (an inexact-zero accumulator).
 - **Blind evaluator cross-check** (sealed BAR-E4-XCHECK, HOLD). The lab evaluator's balls overlap a blind replicator's
   certified Arb balls (real-line Fourier quadrature from the q-expansion, no shared code) at all 10 points (x up to 9000;
-  t = 19/50, 21/50, 0); worst relative gap 4.0·10⁻³⁴; windings 1 on [5, 15] × [−1/5, 1/5] and 4 on
+  t = 19/50, 21/50, 0); worst relative gap below 4.1·10⁻³⁴; windings 1 on [5, 15] × [−1/5, 1/5] and 4 on
   [8996, 9000] × [−1/2, 1/2] equal the blind counts; a perturbed a_2 fails at 10 of 10.
 - **Blind box test** (sealed BAR-E5-BOXBLIND and amendment, HOLD). A blind re-implementation of the box test from the
   lemma text certifies every reported box with x ≥ 5000 (0.3604 at 5000 up to 0.9409 at 124,000; ours 0.1674 to 0.9341);
-  the pieces with a shared derivation agree within 5%; our two largest error terms at x = 5000 (0.125 and 0.386, as shares of the main term) are
-  larger than the blind seat's independently derived bounds for the same terms (0.054 and 0.278). Disclosed: the blind seat saw the printed
+  the pieces with a shared derivation agree within the sealed tolerance (5%, or 0.005 of the main term; the largest
+  relative gap, 21%, is on the smallest piece, ERR_M 0.0063 against 0.0052); our E_A and ρE_B error terms at x = 5000
+  (0.1254 and 0.3861, as shares of the main term) are larger than the blind seat's independently derived bounds for the
+  same terms (0.0538 and 0.2783). Disclosed: the blind seat saw the printed
   margins of the lemma text.
 - **Probe** (sealed BAR-E0-PROBE, HOLD). The far-region start X_T = 5000 (the margin rule was confirmed there, with
   values disclosed before sealing) and the walker rate (8.08 points per unit, 1.22 s per point at x ≈ 5000).
@@ -185,7 +187,8 @@ t ≥ 19/50 + (374/1000)²/2 = 0.449938. The lower bound Λ ≥ 0 is Dobner's Th
 ## 5. Prior art and search floor
 
 - **Degree 1:** Polymath15 (arXiv:1904.12438, Theorem 1.1: Λ ≤ 0.22 for zeta); Freire, González-Riquelme, Muñoz, Poblete,
-  Salinas (arXiv:2610.27343: Λ ≤ 953/3200 = 0.2978125 for primitive real characters of conductor 3 to 400; preprint).
+  Salinas (arXiv:2610.27343; preprint: Λ ≤ 953/3200 = 0.2978125 in v1 of 19 October 2026 for primitive real characters
+  of conductor 3 to 400, improved to 95241/320000 = 0.297628125 in v2 of 20 November 2026).
 - **Setting:** Dobner (arXiv:2005.05142: the constant on S♯ and Λ ≥ 0; no bound below 1/2 in degree 2); Andrade–Chang–
   Miller (arXiv:1310.3477, §2.4, Lemma 2.3: the constant for holomorphic newforms with even functional equation, with
   s = 1/2 + ix; no numerical upper bound).
@@ -215,11 +218,13 @@ What this note leaves open. None of it bears on BSD or the Riemann hypothesis.
 
 - **The barrier route.** Polymath15's criterion (Proposition 3.3 with de Bruijn's theorem) replaces the big rectangle by
   a zero-free band near the edge of the critical strip at t = 0 and a thin barrier watched for every t ≤ t_0 (to prove
-  no sheep left the field, you count the sheep and check the fence). For 11a the t = 0 band is not published to the
-  needed height. A design estimates about a fourfold saving here and about 20–50 instead of 200–300 CPU-hours for Δ.
+  no sheep left the field, you count the sheep and check the fence). For 11a a search (not a full gate) found no
+  published check of the t = 0 band to the needed height. A design estimates about a fourfold saving in computing here
+  (it judges the new code and proofs not worth it for 11a alone) and about 20–50 instead of 200–300 CPU-hours for Δ.
   *Status:* UNTESTED observation from this work (design only). *Start here:* `bundle/barrier/DESIGN.md`; `bundle/cert/`.
   *Ceiling:* the same theorem by a second route, and an explicit bound below 1/2 for Δ.
-- **A family of curves.** Only the coefficients and the eta-product evaluator are specific to conductor 11. *Status:*
+- **A family of curves.** No step is special to conductor 11, but the coefficients, the eta-product evaluator and the
+  level and bad-prime Euler factors in the far-region constants change from curve to curve. *Status:*
   UNTESTED observation from this work (not attempted). *Start here:* `bundle/cert/cert_core_ec.py`,
   `bundle/tail/tail_ec.py`, `bundle/probe/ap_big.py`. *Ceiling:* a table of bounds below 1/2 against the conductor; via
   the product lemma of our weight-1 record, bounds for products of such L-functions.
@@ -228,14 +233,15 @@ What this note leaves open. None of it bears on BSD or the Riemann hypothesis.
   floating-point only, with two citations made from memory. *Status:* UNTESTED observation from this work (not
   certified). *Start here:* `bundle/blind-seats/twin/TAIL-LEMMA-TWIN.md`. *Ceiling:* one certified lemma for every
   newform.
-- **X_T = 4000.** The blind box seat's tighter error bounds give a margin of +0.2228 at x = 4000, where ours is negative (about −0.017).
+- **X_T = 4000.** With its own bounds for every piece, the blind box seat's margin in the box 4000 ≤ x ≤ 4001 is
+  +0.2228, where ours is negative (about −0.017).
   *Status:* UNTESTED observation from this work (not refereed, not used). *Start here:*
   `bundle/blind-seats/boxblind/RESULT.md`, `bundle/e5/compare_out.txt`. *Ceiling:* a near rectangle of length 4000 or
-  less, about 40% less walking.
-- **Odd functional equation.** For root number −1 (for example the rank-1 curve 37a1, y² + y = x³ − x) ξ is odd and
+  less, about a third (36%) less walking.
+- **Root number −1 (odd analytic rank).** For root number −1 (for example the rank-1 curve 37a1, y² + y = x³ − x) ξ is odd and
   vanishes at the centre; Dobner's S♯ asks for ξ(s) = ξ(1 − s) and Andrade–Chang–Miller treat the even case. *Status:*
   UNTESTED observation from this work (not attempted). *Start here:* Steps 0–1 above. *Ceiling:* a definition and a
-  first explicit bound for an L-function with a forced central zero.
+  explicit bound below 1/2 for an L-function with a forced central zero.
 
 ## References (opened unless marked)
 
@@ -245,8 +251,8 @@ What this note leaves open. None of it bears on BSD or the Riemann hypothesis.
 - NIST Digital Library of Mathematical Functions: §5.6.6, §5.11(ii), §23.18.5, §27.14.14.
 - J. Andrade, A. Chang, S. J. Miller, Newman's conjecture in various settings, arXiv:1310.3477: §2.4, Lemma 2.3.
 - Freire, González-Riquelme, Muñoz, Poblete, Salinas, Upper bounds on the de Bruijn–Newman constant for Dirichlet
-  L-functions with primitive real-valued characters, arXiv:2610.27343 (October 2026; preprint): introduction and
-  Theorem 1.1, Remark 3.1.
+  L-functions with primitive real-valued characters, arXiv:2610.27343, preprint: v1 (19 October 2026; full text) introduction, Theorem 1.1, Remark 3.1; v2 (20 November
+  2026; abstract only).
 - G. A. Hiary, M. Ireland, M. Kyi, arXiv:2408.00187: §7.
 - LMFDB: newform 11.2.a.a; L-function 2-11-1.1-c1-0-0; knowl cmf.hecke_operator; elliptic curve 37.a1.
 - A. Pearce-Crump, arXiv:2609.39706 v2: Lemma 2.1.

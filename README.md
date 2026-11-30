@@ -9,25 +9,25 @@ Moki & Julio (AI-assisted) · 2026 · version 1.0 (staged)
 **Read** [NOTE.md](NOTE.md) · **Re-run** [bundle/README.md](bundle/README.md) · **Check how far each claim is
 checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECARD.md](SCORECARD.md)
 
-> Walk once around a rectangle with 73,995 guaranteed-precision steps, check a written estimate in 694 boxes out to
-> x = 2 trillion, and every zero of this L-function is pinned within 0.374 of the line. One more turn of the dial
-> by 0.374²/2 puts them all on it.
+> Turn the heat dial to 0.38, walk once around a rectangle with 73,995 guaranteed-precision evaluations, check a
+> written estimate in 694 boxes out to x = 2 trillion, and every zero of the smoothed function is pinned within 0.374
+> of the line. One more turn of the dial by 0.374²/2 puts them all on it.
 
 ## In plain words
 
 Number theorists study **L-functions**: functions built from whole numbers. The places where such a function equals
 zero, its **zeros**, are where the famous questions live. One of the most studied L-functions belongs to the
-**elliptic curve** y² + y = x³ − x² − 10x − 20, the curve of smallest "conductor" (11) and the first entry in every
-table of such curves.
+**elliptic curve** y² + y = x³ − x² − 10x − 20, the curve 11a1, of the smallest possible "conductor" (11); its two
+isogenous companions share this L-function.
 
 Every L-function carries a **heat dial** t. Turning the dial up smooths the function and pushes its zeros onto one line.
 The smallest setting at which every zero already sits on the line is called the **de Bruijn-Newman constant** Λ. It is
-known that Λ ≥ 0 (Dobner 2020), and classical theory gives Λ ≤ 1/2 for free. Below 1/2, numbers were known only for
-"degree 1" L-functions (the Riemann zeta function and, since October 2026, real Dirichlet characters) and, in our own
-earlier record, for two weight-1 modular forms.
+known that Λ ≥ 0 (Dobner 2020), and classical theory gives Λ ≤ 1/2 for free. As far as our dated search found
+(below), numbers below 1/2 were known only for "degree 1" L-functions (the Riemann zeta function and, since October
+2026, real Dirichlet characters) and, in our own earlier record, for two weight-1 modular forms.
 
 **We prove Λ ≤ 0.449938 for the L-function of this curve.** As far as our dated search went, it is the first explicit
-bound below 1/2 for the L-function of any modular form of weight 2 or more, and so for any elliptic curve.
+bound below 1/2 for the L-function of any newform of weight 2 or more, and so for any elliptic curve.
 
 **Scale.** All numbers here use the scale of Polymath15 and Dobner, called the **z-scale** (s = (1 + iz)/2), in which
 the classical bound is 1/2. Andrade, Chang and Miller (2013) define the same constant with s = 1/2 + ix, so x = z/2 and
@@ -37,13 +37,14 @@ every Λ in their scale is **4 times smaller**: classical 1/8, and our bound wou
 for this L-function) are about the same function, but this result bears on neither: it proves neither, and assumes
 neither. The gain over 1/2 is modest, and much weaker than the degree-1 bounds.
 
-**The idea in one picture (the computer step).** Stand in a field and keep your eyes on a flagpole while you walk once
-around the field's fence. If the pole is inside the field, you have turned your head all the way round, once, by the
+**The idea in one picture (the computer step).** Stand in a field and keep your eyes on a tree while you walk once
+around the field's fence. If the tree is inside the field, you have turned your head all the way round, once, by the
 time you are back. If it is outside, your head swings and comes back without a full turn. Counting the full turns counts
-the poles inside, without ever stepping into the field. **Where the picture breaks.** The "poles" are zeros of a
+the trees inside, without ever stepping into the field. **Where the picture breaks.** The "trees" are zeros of a
 function, the "field" is a rectangle in the complex plane (a flat map of numbers with two coordinates), and what we
-watch is the direction in which the function's computed value points. Every value carries a guaranteed error bar, so
-a turn cannot be missed between two steps.
+watch is the direction in which the function's computed value points. The function never blows up anywhere (it has no
+poles), so the full turns count exactly its zeros inside. Every value carries a guaranteed error bar, and each step is
+certified short enough that the value cannot swing by half a turn or more between two points, so no turn is missed.
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 from 0.4899 to 0.374, it reaches the line at 0.449938](figures/heat-dial-ceiling.svg)
 
@@ -91,12 +92,13 @@ Full statement, proof and every assumption: [NOTE.md](NOTE.md). Status of every 
 - Nothing here bears on the Birch and Swinnerton-Dyer conjecture or on the Riemann hypothesis (ordinary or generalised).
   We do not prove that the zeros of this L-function lie on the line; we prove that a heat setting of 0.449938 puts them
   there.
-- It is one curve. Nothing is claimed for other curves, for Ramanujan's Δ, or for curves of odd rank (see Open doors).
+- It is one curve. Nothing is claimed for other curves, for Ramanujan's Δ, or for curves with root number −1 (see Open doors).
 - "First" is a dated search floor (above), not a clearance. Sections of one long 2026 Zenodo record were not opened, and
   arXiv after 2026-11-04 was seen only through searches.
-- The clean-room rebuild re-walked two edges of the near rectangle and the controls from scratch, re-ran the far-region
-  box with the smallest margin and re-checked the 50 stored walks; it did **not** re-run all 50 walks (14.24 CPU-hours)
-  or all 694 far-region boxes (about an hour). See [bundle/CLEANROOM.md](bundle/CLEANROOM.md).
+- The clean-room rebuild (17 of 17 comparisons identical) re-walked two edges of the near rectangle and both controls
+  from scratch, re-ran the far-region segment that holds the box with the smallest margin, and re-checked the 50 stored
+  walks; it did **not** re-run all 50 walks (14.24 CPU-hours) or all 694 far-region boxes (about an hour). Its first
+  pass failed on a line-ending conversion by git, not on any number; see [bundle/CLEANROOM.md](bundle/CLEANROOM.md).
 - The evaluator program still carries a lab docstring that says "DRAFT PORT (not sealed, not refereed)". It was sealed
   unchanged (the walks are pinned to its hash) and has since had a referee read.
 
@@ -124,7 +126,7 @@ flowchart LR
 
 The band 0.374 ≤ y ≤ 0.49 (y is the distance from the line) is split at x = 5000.
 
-- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The flagpole picture above: walk around the rectangle
+- **Near region, 0 ≤ x ≤ 5000: a certified walk.** The tree-and-fence picture above: walk around the rectangle
   [0, 5000] × [0.374, 0.5] and count how often the function's value turns around zero. The count is 0, so there is no
   zero inside. The walk used 50 pieces, 402 sub-segments and 73,995 evaluations in ball arithmetic (14.24 CPU-hours);
   the total turning is 1.506·10⁻⁵³ ± 6.34·10⁻⁷ radians, far from a full turn (2π). A separate checker re-derived each
@@ -151,24 +153,27 @@ A method that proves "no zeros here" must be able to find zeros where they exist
 - **Low control:** around [5, 15] × [−1/5, 1/5] the walker finds winding 1, equal to the count of an independent
   implementation that shares no code (the blind replicator seat).
 - **High control:** around [4996, 5000] × [−1/2, 1/2], at the far end of the walked region, it finds winding 5 (total
-  turning 10π ± 5.4·10⁻²⁷, 85 points), equal to the 5 sign changes counted beforehand by an independent method (PARI/GP),
+  turning 10π ± 5.5·10⁻²⁷, 85 points), equal to the 5 sign changes counted beforehand by an independent method (PARI/GP),
   and it refuses to walk straight through one of those zeros ("cannot certify step").
 - **Blind cross-check of the evaluator:** at 10 points up to x = 9000 its balls overlap the certified balls of the blind
-  replicator (worst relative gap 4.0·10⁻³⁴); a wrong coefficient (a perturbed a_2) fails at all 10.
+  replicator (worst relative gap below 4.1·10⁻³⁴); a wrong coefficient (a perturbed a_2) fails at all 10.
 - **Blind check of the far-region lemma:** a second seat re-implemented the box test from the written lemma alone; it
-  certifies every reported box with x ≥ 5000, and the pieces derived the same way agree within 5%.
+  certifies every reported box with x ≥ 5000, and the pieces derived the same way agree within the sealed tolerance
+  (5%, or 0.005 of the main term; the largest relative gap, 21%, is on the smallest piece). The blind seat had seen the
+  printed margins of the lemma text.
 
 ## Fairness and credit
 
 - **Degree 1.** Polymath15 (2019; Λ ≤ 0.22 for the Riemann zeta function) built the architecture (heat flow, an
-  effective approximation, barrier and tail arguments) on which every later explicit bound rests; Section 8.5 of their
+  effective approximation, barrier and tail arguments) on which later explicit bounds, including Freire et al.'s and ours, build; Section 8.5 of their
   paper is the source of the Euler-mollifier idea used here. Freire, González-Riquelme, Muñoz, Poblete and Salinas
-  (October 2026, preprint) gave the first explicit bounds below 1/2 for Dirichlet L-functions (Λ ≤ 0.2978125 for real
-  characters of conductor up to 400). Our bound is much weaker than theirs; it is in a different family.
+  (October 2026, preprint) gave the first explicit bounds below 1/2 for Dirichlet L-functions (Λ ≤ 953/3200 = 0.2978125
+  in version 1 for primitive real characters of conductor 3 to 400, improved to 95241/320000 = 0.297628125 in version 2
+  of 20 November 2026). Our bound is much weaker than theirs; it is in a different family.
 - **The setting.** Dobner (2020; Acta Arith. 2021) defined the constant for the whole extended Selberg class, proved
   Λ ≥ 0 there, and stated de Bruijn's strip theorem in the form both turns of our dial use. Andrade, Chang and Miller
   (2013) defined it for newforms (in the x = z/2 scale).
-- **Tools.** Palojärvi and Zhao (2025, v2) give the explicit convexity bound used in the middle of the critical strip;
+- **Tools.** Palojärvi and Zhao (arXiv 2025; version 2, August 2026) give the explicit convexity bound used in the middle of the critical strip;
   Trefethen and Weideman (2014) the trapezoid-rule error bound behind the evaluator.
 - **Our own earlier record.** The method is a port of our weight-1 record
   [debruijn-newman-degree-two](https://github.com/Hashirama1337s/debruijn-newman-degree-two)
@@ -190,7 +195,7 @@ Questions this lets you answer:
 - Does H_t of this curve have zeros inside a rectangle I choose, at the heat setting I give?
 - How much room does the far-region estimate have at a given height?
 
-**Re-run the checks** (about 10 minutes on one core; Python 3.11 with
+**Re-run the checks** (about 5 minutes on one core; Python 3.11 with
 `pip install gmpy2==2.3.1 mpmath==1.3.0 python-flint==0.9.0 numpy==2.4.4 matplotlib==3.11.0`):
 
 ```
@@ -201,7 +206,7 @@ python tools/reproduce.py ../ecdbn-work   # 12 steps in a fresh work folder; add
 ```
 
 You should see `check_pins: ALL MATCH (...)` and `reproduce: ALL PASS (17 comparisons)`. The steps (coefficients
-regenerated, the 50 stored walks re-combined, eight negative tests, two edges and two controls re-walked from scratch,
+regenerated, the 50 stored walks re-combined, seven negative tests and one unaltered control, two edges and two controls re-walked from scratch,
 the tightest far-region segment and the far bound re-computed, the figures re-drawn) are listed in
 [bundle/README.md](bundle/README.md).
 
@@ -254,16 +259,17 @@ Riemann hypothesis.
 - **A cheaper route: the barrier.** Polymath15 did not walk a big rectangle for zeta; they watched a thin barrier over
   time. To prove no sheep left the field, you don't search every square metre: you count the sheep and check the fence.
   Here the "count" is a zero-free band near the edge of the critical strip at t = 0 (a check much weaker than the
-  Riemann hypothesis, but nobody has published it for this curve to the height needed), and the "fence" is a thin strip
-  watched for every t from 0 to 0.38. A feasibility design estimates about 4 times less computing for this curve and
-  roughly 20 to 50 CPU-hours instead of 200 to 300 for Ramanujan's Δ. *Status:* UNTESTED observation from this work
+  Riemann hypothesis; a search, not a full prior-art gate, found no published certified check of it for this curve to the
+  needed height), and the "fence" is a thin strip watched for every t from 0 to 0.38. A feasibility design estimates
+  about 4 times less computing for this curve (computing only; the design judges the new code and proofs not worth it
+  for this curve alone) and roughly 20 to 50 CPU-hours instead of 200 to 300 for Ramanujan's Δ. *Status:* UNTESTED observation from this work
   (a design and timing probes, nothing run). *Start here:* `bundle/barrier/DESIGN.md` (the criterion restated with page
-  numbers, costs, and a 2-D positivity check that holds for this curve and Δ), and the certified evaluator in
+  numbers, costs, and the positivity of Φ that rules out zeros on the left edge, a one-line proof for this curve and Δ), and the certified evaluator in
   `bundle/cert/`. *Ceiling:* the same theorem by a second route, and a first explicit bound below 1/2 for Δ at a
   fraction of the walking cost.
-- **A family of curves.** Nothing in the method is specific to conductor 11 except the coefficients and the eta-product
-  evaluator. Other weight-2 newforms that are eta quotients need only those two changes; other curves need a different
-  q-series bound in the evaluator. A table of bounds against the conductor, as Freire et al. give in degree 1, is the
+- **A family of curves.** The method has no step special to conductor 11, but the coefficients, the eta-product
+  evaluator, and the level and bad-prime Euler factors in the far-region constants change from curve to curve. Other
+  curves whose newform is an eta quotient keep the evaluator's design; the others need a different q-series bound in it. A table of bounds against the conductor, as Freire et al. give in degree 1, is the
   natural target, and via the product lemma of our earlier record it would also give bounds for products, such as the
   L-functions of some modular Jacobians. *Status:* UNTESTED observation from this work (not attempted here; the list of
   eta-quotient curves was not checked). *Start here:* `bundle/cert/cert_core_ec.py` (eta products of any weight; the
@@ -278,18 +284,20 @@ Riemann hypothesis.
   *Start here:* `bundle/blind-seats/twin/TAIL-LEMMA-TWIN.md` and its scripts. *Ceiling:* one certified lemma that hands
   any newform a proven far-region start, so only the near rectangle needs computing.
 - **A shorter walk: start the far region at x = 4000.** The blind box seat bounded two of the error terms more tightly
-  than our lemma does (its bounds use exact coefficient sums). With its bounds the far-region margin is still +0.2228 at
-  x = 4000, where ours is negative (about −0.017). Adopting them would need a referee read of those bounds; since the walk cost grows like
-  the square of its length, it would save about 40% of the walk here, and more for Δ. *Status:* UNTESTED observation
+  than our lemma does (its bounds use exact coefficient sums). With its own bounds for every piece, the blind seat's
+  margin in the box 4000 ≤ x ≤ 4001 is +0.2228, where ours is negative (about −0.017). Adopting its bounds would need a
+  referee read; since the walk cost grows like the square of its length, it would save about a third of the walk here
+  (1 − (4000/5000)² = 36%), and more for Δ. *Status:* UNTESTED observation
   from this work (seen in the blind seat's numbers, not used). *Start here:* `bundle/blind-seats/boxblind/RESULT.md`,
   `bundle/e5/compare_out.txt`. *Ceiling:* the same theorem with a near rectangle of length 4000 or less.
-- **Curves of odd rank.** This curve has root number +1 and rank 0. For a curve with root number −1, such as the
+- **Curves with root number −1 (odd analytic rank).** This curve has root number +1 and rank 0. For a curve with root number −1, such as the
   rank-1 curve of conductor 37, the completed L-function is odd and has a forced zero at the centre; the setting we use
   (Dobner's class, which asks for ξ(s) = ξ(1 − s), and the newforms with an even functional equation of Andrade, Chang
-  and Miller) does not cover it as stated, so the constant needs a careful definition first. *Status:* UNTESTED
+  and Miller) does not cover it as stated, so whether the definition and Dobner's results carry over has to be checked
+  first. *Status:* UNTESTED
   observation from this work (not attempted). *Start here:* Step 0 and Step 1 of [NOTE.md](NOTE.md), where evenness
-  enters, and `bundle/cert/` (the symmetry check). *Ceiling:* a definition and a first explicit bound for an L-function
-  whose central value vanishes.
+  enters, and `bundle/cert/cert_core_ec.py` (change CHG-b, where the evaluator uses Φ(−u) = Φ(u)). *Ceiling:* a definition
+  and an explicit bound below 1/2 for an L-function whose central value vanishes.
 
 ## How to cite
 

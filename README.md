@@ -87,6 +87,10 @@ now reaches an elliptic curve.
 Full statement, proof and every assumption: [NOTE.md](NOTE.md). Status of every claim, with the files behind it:
 [bundle/STATUS.md](bundle/STATUS.md).
 
+Every sealed test, failures included:
+
+![Scorecard: of six sealed tests, all six held, none failed and none void](SCORECARD.svg)
+
 ## What we do not claim
 
 - **No human expert has checked any of it.** All reviewers are AI reviewers.

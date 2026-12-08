@@ -16,35 +16,49 @@ checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECA
 
 ## In plain words
 
-**The big question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous
+**The question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous
 questions are about the places where they equal zero, their **zeros**. Each one has a **heat dial**: turning it up
 smooths the function and herds the zeros onto one line. How far must the dial turn before every zero is on the line?
 That setting is called Λ, the de Bruijn-Newman constant. We bound it from above for the L-function of the curve
-y² + y = x³ − x² − 10x − 20, an **elliptic curve** known as 11a1.
+y² + y = x³ − x² − 10x − 20, an **elliptic curve** (a curve with an equation of this shape) known as 11a1.
 
-**The picture.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the
+**The analogy.** The bell rings and children walk in from the playground. A rule (de Bruijn, 1950) says how long the
 stragglers can take: the farther out the farthest one might be, the longer the wait. Started from the far fence, it
-promises everyone is in by 1/2, the classical answer. Instead of waiting, we look: partway through, a computer walks
-around the outer band of the playground watching one arrow, the function's value, which would spin a full turn for each
-zero inside. It never does, and a written estimate covers the endless far end. With the farthest child now closer, the
-countdown restarts shorter. **Where the picture breaks.** The children are zeros on a flat map of numbers, and the rule
-is a proven worst case, not the path any zero takes.
+promises everyone is in by 1/2, the classical answer. Instead of waiting, we look once: at a dial setting of 0.38, a
+computer walks around the outer band of the playground watching one arrow, the function's value, which would spin a
+full turn for each zero inside. It never does, and a written estimate covers the band's endless far end. With the
+farthest child now known to be closer, the countdown restarts shorter. Where the picture breaks: the children are
+zeros on a flat map of numbers, and the rule is a proven worst case, not the path any zero takes.
 
-**The surprise.** One look at one empty band lowers the whole answer. The rule's modern form, and the proof that Λ is
-never below 0, are Dobner's; the machinery comes from Polymath15, an open online collaboration that built it for the
-Riemann zeta function.
+**The surprise.** One look at one empty band lowers the whole answer. At 0.38 the farthest a zero could be drops from
+0.4899 to 0.374, and one more turn of the dial by 0.374²/2 puts them all on the line: 0.38 + 0.374²/2 = 0.449938. The
+rule's modern form, and the proof that Λ is never below 0, are Dobner's; the machinery comes from Polymath15, an open
+online collaboration that built it for the Riemann zeta function.
 
-**What was missing.** As far as our dated search found, nobody had proved an explicit value below 1/2 for any elliptic
-curve.
+**What nobody knew.** As far as our dated search found (arXiv through 2026-11-04, Zenodo through 2026-11-29), nobody
+had proved an explicit value below 1/2 for any elliptic curve. That search is a floor, not a clearance.
 
-**Where we are.** We prove **Λ ≤ 0.449938** for this curve, a modest gain over 1/2. AI-reviewed, not yet by a human
-expert; "first" is as far as our dated search found; full limits below. It bears on neither the Birch and
-Swinnerton-Dyer conjecture nor the Riemann hypothesis, two famous open problems about this same function.
+**Where we are.** We prove **Λ ≤ 0.449938** for this curve, a modest gain over 1/2. The computer parts are
+`CERTIFIED`: one walk around a rectangle with 73,995 evaluations carrying guaranteed error bars, and the written
+estimate checked in 694 boxes out to x = 2 trillion. The rest is `PROVED` in writing or rests on published theorems
+we opened, with a handful of arithmetic
+steps also checked by Lean, a proof-checking program. We sealed six tests before running them: all six held, none
+`FAILED`, none `VOID`, two of them under written amendments. The slips are on record: we ran six walks at once,
+above our own rule of two (it does not enter any certified number); a fresh rebuild first failed on a
+line-ending conversion by git, not on any number; and one scorecard flag, STALE, is explained in the seals file.
+Reviewed by our own referees, not yet by a human expert.
 
 **Why it matters.** A finite computation plus a written estimate closes an endless region, and machinery built for zeta
 now reaches an elliptic curve.
 
-**If you want to build on this.** Re-run the quick check in about a minute: `python tools/reproduce.py ../ecdbn-work --quick`
+**Magic-trick line.** One walk around one rectangle, plus one estimate checked in 694 boxes, herds every zero of an
+elliptic curve's L-function onto the line by a dial setting of 0.449938, ahead of the classical 1/2.
+
+**Ceiling line.** It is one curve and a modest gain, much weaker than the degree-1 bounds (the family zeta belongs to). It does not
+prove that the zeros of this L-function lie on the line, and it bears on neither the Birch and Swinnerton-Dyer
+conjecture nor the Riemann hypothesis, two famous open problems about this same function.
+
+If you want to build on this, re-run the quick check in about a minute: `python tools/reproduce.py ../ecdbn-work --quick`
 (setup in "Reproduce and reuse").
 
 ![The proven ceiling on how far any zero can sit from the line, against the heat dial t: the classical curve reaches the line at 1/2; after a computer proof cuts the ceiling at t = 0.38 from 0.4899 to 0.374, it reaches the line at 0.449938](figures/heat-dial-ceiling.svg)

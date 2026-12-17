@@ -333,6 +333,7 @@ Zenodo, https://doi.org/10.5281/zenodo.24668062. See
 
 - [debruijn-newman-degree-two](https://github.com/Hashirama1337s/debruijn-newman-degree-two): the weight-1 record this
   release ports (Λ ≤ 0.449938 for η(z)η(23z), and a product lemma for Dedekind zeta functions; DOI 10.5281/zenodo.24318337).
+- [debruijn-newman-every-newform](https://github.com/Hashirama1337s/debruijn-newman-every-newform): one bound for every holomorphic newform of trivial character, Λ_f ≤ 0.4921 (0.4817 for every elliptic curve).
 - All projects: [the Moki & Julio lab map](https://github.com/Hashirama1337s).
 
 ## Licence and assistance

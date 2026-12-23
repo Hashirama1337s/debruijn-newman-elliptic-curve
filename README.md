@@ -75,7 +75,7 @@ Reviewed by our own referees, not yet by a human expert.
 now reaches an elliptic curve.
 
 **Magic-trick line.** One walk around one rectangle, plus one estimate checked in 694 boxes, herds every zero of an
-elliptic curve's L-function onto the line by a dial setting of 0.449938, ahead of the classical 1/2.
+elliptic curve's L-function onto the line by a dial setting of 0.449938, sooner than the classical 1/2.
 
 **Ceiling line.** It is one curve and a modest gain, much weaker than the degree-1 bounds (the family zeta belongs to). It does not
 prove that the zeros of this L-function lie on the line, and it bears on neither the Birch and Swinnerton-Dyer
@@ -234,7 +234,7 @@ A method that proves "no zeros here" must be able to find zeros where they exist
   repository is prepared. The weight-2 code here does not have the sliver.
 - **Independent seats** (roles, not people): a blind replicator wrote its own evaluator from a specification; a blind
   box seat re-implemented the far-region test from the lemma text; a blind twin derived a general far-region lemma
-  without seeing ours; hostile referee seats read the lemma, the evaluator, the checker and the assembled theorem.
+  without seeing ours; strict referee seats read the lemma, the evaluator, the checker and the assembled theorem.
 
 ## Reproduce and reuse
 
@@ -289,7 +289,7 @@ when the path passes through a zero. It is slow far out (about 1.2 s per evaluat
 - **Sealed prediction** - a pass/fail bar written down and hashed before the run.
 - **Search floor** - a dated search of named sources; not proof that nobody did it before.
 
-## How we would attack the next level
+## How we would take the next step
 
 The next question is Ramanujan's Δ (weight 12, level 1), and then a table of curves. The engine carries over: the
 evaluator is already written for any eta product of any weight and was checked against PARI/GP on Δ; the far-region

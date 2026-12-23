@@ -175,7 +175,7 @@ t ≥ 19/50 + (374/1000)²/2 = 0.449938. The lower bound Λ ≥ 0 is Dobner's Th
   reference, never in a certified step. The evaluator's Cauchy bound uses a float angle and a float contour; their
   relative offsets (about 10⁻¹² or less) are absorbed by its 0.98 cone factor and the at least 1% slack of each cell of
   its majorant sums.
-- **Review depth: AI referee seats only, no human expert.** The tail lemma had two AI referee reads (a hostile read:
+- **Review depth: AI referee seats only, no human expert.** The tail lemma had two AI referee reads (a strict read:
   correct, with paperwork fixes, all applied; a cross-read against a blind twin derivation: correct) and a blind
   re-implementation (BAR-E5). The evaluator, the combiner and this assembled theorem had one AI referee read each
   (accept with fixes, all applied; the referee re-ran one walk and the tightest tail box, both identical to the sealed

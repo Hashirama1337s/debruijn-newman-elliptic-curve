@@ -1,6 +1,6 @@
 # A heat dial for zeros: a proven bound below 1/2 for an elliptic curve
 
-**For the L-function of the elliptic curve of conductor 11 we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).**
+**How far must you turn a "heat dial" before every zero of an elliptic curve's L-function lands on one line? For the curve of conductor 11 we prove 0.449938 is enough, where classical theory gives 1/2. It bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis.**
 
 ![A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2).](brand/header.svg)
 
@@ -17,6 +17,27 @@ checked** [bundle/STATUS.md](bundle/STATUS.md) · **Every sealed test** [SCORECA
 > of the line. One more turn of the dial by 0.374²/2 puts them all on it.
 
 ## In plain words
+
+**The question.** An elliptic curve comes with an L-function, and famous questions ask where that function equals zero. It has a heat dial: turning it up herds the zeros onto one line. How far must it turn before all of them are there?
+
+**The analogy.** The bell rings, and children walk in from the playground. A rule from 1950 says how long the stragglers can take, judged from the far fence. We look once, partway through, at the outer band. If nobody is there, the farthest child is closer than feared, and we can promise that everyone is in sooner.
+
+**The surprise.** One look at one empty band lowers the proven limit from 1/2 to 0.449938. The rule's modern form is Dobner's, and the machinery comes from Polymath15, an open online collaboration that built it for the Riemann zeta function.
+
+**What nobody knew.** As far as our dated search found, nobody had proved an explicit value below 1/2 for any elliptic curve.
+
+**Where we are.** Proved. The computer part is one walk around a rectangle with 73,995 evaluations, and an estimate checked in 694 boxes. All six sealed tests held, two of them under written amendments. Not yet reviewed by a human expert.
+
+**Why it matters.** Machinery built for the zeta function now reaches an elliptic curve.
+
+**Magic-trick line.** One walk around one rectangle, plus one written estimate, brings forward the deadline for every zero of this function.
+
+**Ceiling line.** One curve and a modest gain. It does not show that the zeros lie on the line without the warming.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
+
+**The claim in full.** For the L-function of the elliptic curve of conductor 11 we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).
 
 **The question.** Number theorists study **L-functions**, functions built from whole numbers, and the famous
 questions are about the places where they equal zero, their **zeros**. Each one has a **heat dial**: turning it up
@@ -59,6 +80,8 @@ elliptic curve's L-function onto the line by a dial setting of 0.449938, ahead o
 **Ceiling line.** It is one curve and a modest gain, much weaker than the degree-1 bounds (the family zeta belongs to). It does not
 prove that the zeros of this L-function lie on the line, and it bears on neither the Birch and Swinnerton-Dyer
 conjecture nor the Riemann hypothesis, two famous open problems about this same function.
+
+</details>
 
 If you want to build on this, re-run the quick check in about a minute: `python tools/reproduce.py ../ecdbn-work --quick`
 (setup in "Reproduce and reuse").

@@ -2,6 +2,8 @@
 
 **For the L-function of the elliptic curve of conductor 11 we proved that a "heat dial" setting of 0.449938 puts every zero on one line, where classical theory gives 1/2 (AI-reviewed, not yet by a human expert; it bears on neither the Birch and Swinnerton-Dyer conjecture nor the Riemann hypothesis).**
 
+![A heat dial for a curve: How much warming lines up the zeros of an elliptic curve? 0.449938, at most, for curve 11a (1950 gave 1/2).](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24668062](brand/doi.svg)](https://doi.org/10.5281/zenodo.24668062) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio (AI-assisted) · 2026 · version 1.0
